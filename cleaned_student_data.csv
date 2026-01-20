@@ -1,0 +1,1001 @@
+student_id,age,gender,study_hours_per_day,social_media_hours,netflix_hours,part_time_job,attendance_percentage,sleep_hours,diet_quality,exercise_frequency,parental_education_level,internet_quality,mental_health_rating,extracurricular_participation,exam_score
+S1000,23,female,0.0,1.2,1.1,no,85.0,8.0,fair,6,master,average,8,yes,56.2
+S1001,20,female,6.9,2.8,2.3,no,97.3,4.6,good,6,high school,average,8,no,100.0
+S1002,21,male,1.4,3.1,1.3,no,94.8,8.0,poor,1,high school,poor,1,no,34.3
+S1003,23,female,1.0,3.9,1.0,no,71.0,9.2,poor,4,master,good,1,yes,26.8
+S1004,19,female,5.0,4.4,0.5,no,90.9,4.9,fair,3,master,good,1,no,66.4
+S1005,24,male,7.2,1.3,0.0,no,82.9,7.4,fair,1,master,average,4,no,100.0
+S1006,21,female,5.6,1.5,1.4,yes,85.8,6.5,good,2,master,poor,4,no,89.8
+S1007,21,female,4.3,1.0,2.0,yes,77.7,4.6,fair,0,bachelor,average,8,no,72.6
+S1008,23,female,4.4,2.2,1.7,no,100.0,7.1,good,3,bachelor,good,1,no,78.9
+S1009,18,female,4.8,3.1,1.3,no,95.4,7.5,good,5,bachelor,good,10,yes,100.0
+S1010,19,female,4.6,3.7,0.8,no,77.6,5.8,fair,1,unknown,good,3,no,63.3
+S1011,23,male,3.9,2.4,2.5,no,71.7,7.9,fair,2,bachelor,average,1,no,74.4
+S1012,19,female,3.7,2.1,0.4,yes,81.1,4.5,fair,1,bachelor,good,9,no,76.9
+S1013,19,female,3.4,2.7,2.7,no,89.3,4.7,fair,4,bachelor,good,10,no,75.8
+S1014,24,male,2.4,1.5,0.7,no,87.4,6.7,poor,6,bachelor,average,9,no,78.9
+S1015,21,male,3.1,5.0,1.0,no,97.5,6.5,good,6,high school,average,7,no,74.0
+S1016,20,male,1.0,0.6,0.2,no,92.9,5.6,poor,3,high school,poor,8,yes,55.2
+S1017,24,female,3.4,2.7,1.2,no,94.7,7.5,poor,0,high school,average,1,yes,70.8
+S1018,24,other,2.0,4.9,2.9,yes,88.3,7.1,good,2,high school,good,5,no,43.9
+S1019,19,male,1.8,2.5,2.4,no,71.1,7.5,fair,1,high school,average,2,no,45.3
+S1020,22,female,3.8,2.3,2.9,no,83.0,6.4,good,3,master,good,1,no,58.5
+S1021,21,male,5.6,2.1,2.4,no,95.6,7.2,fair,1,high school,good,3,no,82.5
+S1022,18,other,4.9,2.3,0.6,no,84.5,6.0,fair,3,high school,average,7,no,98.7
+S1023,24,female,1.1,4.1,1.4,yes,90.0,9.0,fair,6,bachelor,good,1,no,43.7
+S1024,20,female,2.0,0.0,0.9,yes,81.8,5.5,fair,4,bachelor,average,2,no,54.9
+S1025,22,male,4.9,4.3,3.3,no,74.7,9.0,fair,1,high school,average,2,yes,69.9
+S1026,22,male,2.0,0.8,0.5,no,83.8,6.5,good,4,bachelor,poor,4,no,73.5
+S1027,18,male,3.2,2.2,2.8,yes,88.1,4.8,fair,5,bachelor,average,3,no,71.1
+S1028,24,male,4.3,2.0,2.8,yes,78.4,8.1,good,5,high school,poor,3,yes,82.8
+S1029,20,female,2.0,3.2,3.8,yes,82.6,6.7,poor,6,high school,poor,10,yes,75.7
+S1030,21,female,3.7,0.6,1.3,no,75.6,7.5,fair,2,master,average,5,no,70.6
+S1031,17,other,1.5,3.1,2.6,yes,96.2,8.0,fair,4,bachelor,average,3,yes,51.3
+S1032,20,other,2.6,4.9,4.3,no,82.1,6.9,good,3,bachelor,good,7,no,52.1
+S1033,18,female,4.0,0.9,1.1,no,99.5,5.8,poor,2,unknown,average,5,no,70.7
+S1034,22,female,1.1,2.7,0.1,no,100.0,7.7,fair,1,high school,good,4,no,51.2
+S1035,21,female,4.2,1.7,0.0,yes,84.2,6.5,good,1,bachelor,average,3,no,72.6
+S1036,20,female,3.5,3.0,2.6,no,74.9,7.3,fair,3,high school,good,4,no,70.7
+S1037,17,male,4.3,2.5,0.0,yes,64.1,3.9,good,0,high school,average,2,no,59.4
+S1038,17,male,3.8,1.7,1.4,no,70.3,7.0,poor,0,bachelor,good,1,no,58.1
+S1039,19,male,5.5,3.1,2.3,no,71.3,5.7,good,1,high school,average,3,no,82.3
+S1040,19,female,3.7,4.7,2.0,no,98.8,8.5,good,6,bachelor,good,2,no,69.7
+S1041,23,female,2.9,2.3,2.3,no,86.2,7.2,good,6,bachelor,average,1,no,66.0
+S1042,18,male,3.7,3.4,2.0,no,88.9,6.8,fair,3,high school,poor,1,yes,63.5
+S1043,24,female,4.3,0.9,3.2,no,62.8,7.1,poor,0,bachelor,good,2,no,65.7
+S1044,20,female,3.6,1.4,0.8,no,73.0,5.3,good,4,high school,poor,9,no,78.5
+S1045,20,male,3.6,3.1,1.1,no,93.9,8.4,fair,1,bachelor,average,5,yes,75.1
+S1046,24,male,2.4,4.3,1.0,no,87.9,8.9,poor,5,high school,average,9,yes,71.0
+S1047,23,female,2.5,2.9,2.7,no,83.5,7.0,good,4,unknown,good,8,yes,59.7
+S1048,22,female,1.4,2.1,2.8,no,90.6,8.4,fair,3,bachelor,good,6,no,52.6
+S1049,22,female,6.1,2.5,2.3,no,100.0,5.8,poor,5,high school,average,1,no,96.5
+S1050,23,female,1.6,1.0,3.1,no,82.8,5.5,fair,4,master,good,10,yes,62.0
+S1051,22,female,2.5,3.2,0.5,no,85.7,6.5,poor,0,high school,average,5,no,59.7
+S1052,19,female,2.4,3.6,3.6,no,86.9,7.0,fair,6,high school,average,1,no,48.4
+S1053,20,female,4.8,2.0,3.5,no,100.0,6.0,good,0,bachelor,good,7,yes,70.6
+S1054,23,female,3.1,1.9,2.6,yes,64.0,7.1,fair,5,high school,good,10,no,68.1
+S1055,20,male,5.4,2.8,3.8,no,91.8,6.9,good,2,high school,good,8,no,87.2
+S1056,24,male,2.5,2.0,0.0,no,83.9,5.3,good,6,bachelor,average,8,no,66.7
+S1057,17,male,3.9,2.4,1.2,no,90.7,7.1,good,1,bachelor,average,7,yes,75.2
+S1058,19,female,2.2,5.0,1.0,no,78.4,7.5,poor,5,master,average,2,yes,46.4
+S1059,21,female,6.7,2.2,2.6,no,84.5,6.7,good,3,master,average,5,yes,97.1
+S1060,19,female,1.7,2.1,0.6,yes,92.1,7.9,fair,1,high school,average,4,no,61.2
+S1061,23,male,4.0,1.7,2.6,no,100.0,5.0,fair,4,bachelor,good,5,no,75.0
+S1062,21,male,4.5,3.4,3.3,yes,93.1,7.1,good,6,high school,good,10,no,94.7
+S1063,17,male,4.1,2.3,2.6,yes,76.5,5.1,fair,3,bachelor,average,9,no,77.6
+S1064,23,male,3.2,1.7,2.1,no,80.8,5.2,good,3,high school,poor,4,yes,68.6
+S1065,18,female,3.3,4.1,0.7,no,80.5,5.7,poor,0,master,good,8,no,69.6
+S1066,20,male,3.6,4.2,0.9,no,67.0,5.4,good,4,bachelor,average,8,no,66.5
+S1067,17,male,3.3,1.8,3.2,no,81.7,5.8,poor,0,master,good,2,no,62.2
+S1068,20,female,4.9,0.3,2.7,yes,92.3,6.2,good,0,bachelor,poor,6,no,82.1
+S1069,22,male,6.8,3.7,1.8,no,72.3,7.5,poor,6,master,average,5,no,100.0
+S1070,18,female,2.7,1.7,1.3,no,95.5,6.1,poor,2,bachelor,good,2,yes,59.7
+S1071,18,female,1.4,3.4,0.0,no,89.9,4.6,fair,0,high school,poor,10,yes,55.1
+S1072,17,male,3.4,0.1,0.6,no,77.7,7.9,fair,1,high school,average,4,yes,77.1
+S1073,18,female,7.4,3.6,3.9,no,83.6,5.5,fair,3,high school,average,7,yes,97.7
+S1074,21,female,2.3,1.0,0.4,no,100.0,6.4,fair,6,unknown,good,1,no,66.9
+S1075,18,female,6.0,3.4,2.0,yes,92.3,7.0,fair,0,bachelor,good,9,yes,99.9
+S1076,20,male,6.0,2.5,2.9,no,85.1,6.7,poor,5,bachelor,average,10,yes,100.0
+S1077,20,female,2.7,1.4,0.4,no,82.6,7.8,fair,1,bachelor,poor,1,no,57.2
+S1078,23,female,4.4,2.0,2.0,yes,85.8,7.1,good,4,master,good,5,no,77.3
+S1079,20,male,5.9,3.3,2.8,yes,79.9,5.5,good,3,master,average,7,no,91.6
+S1080,23,male,2.9,2.6,1.8,no,64.0,9.1,good,6,high school,good,8,no,70.7
+S1081,20,other,3.2,3.2,5.0,no,100.0,6.7,good,5,high school,poor,2,no,57.6
+S1082,21,female,2.6,4.9,0.0,yes,86.6,6.3,fair,6,high school,poor,4,no,60.2
+S1083,24,male,2.0,0.6,3.0,no,89.0,7.7,poor,6,high school,good,2,yes,50.5
+S1084,23,female,2.5,4.4,1.6,no,84.4,6.8,fair,5,bachelor,average,4,no,51.3
+S1085,19,male,1.7,2.6,2.6,no,77.6,7.0,good,4,bachelor,good,6,no,53.5
+S1086,22,male,3.6,1.4,2.3,no,83.1,9.5,good,5,bachelor,poor,6,no,79.2
+S1087,17,male,2.3,0.9,1.0,no,69.0,6.2,fair,1,master,average,2,yes,47.2
+S1088,20,male,3.9,2.3,2.1,no,100.0,6.1,poor,6,bachelor,good,4,no,73.4
+S1089,18,male,1.2,3.6,0.0,no,72.7,6.6,poor,4,high school,average,4,yes,41.1
+S1090,24,male,4.0,2.3,2.5,no,74.7,7.8,fair,6,bachelor,good,1,no,77.8
+S1091,20,female,4.8,4.3,2.1,no,80.6,4.7,fair,5,high school,average,2,no,63.4
+S1092,18,male,0.5,0.8,2.5,yes,97.9,4.1,poor,4,high school,good,3,no,43.9
+S1093,22,male,4.1,2.5,3.0,no,85.1,5.8,good,4,unknown,good,5,no,70.2
+S1094,22,female,5.3,1.0,2.2,no,72.6,4.5,fair,0,high school,average,8,no,81.3
+S1095,22,male,1.7,2.9,2.0,no,97.5,6.0,good,0,high school,good,6,no,50.2
+S1096,18,female,6.0,3.6,0.8,no,92.3,7.1,good,0,high school,good,3,no,87.9
+S1097,20,male,4.1,2.0,1.0,no,90.4,5.4,good,5,bachelor,average,6,no,80.9
+S1098,22,male,2.4,0.0,3.1,no,92.2,4.8,good,3,bachelor,good,7,yes,63.9
+S1099,21,male,3.4,2.7,3.4,no,100.0,6.6,good,1,high school,good,6,no,65.6
+S1100,23,male,4.3,3.0,1.5,no,100.0,7.5,good,5,unknown,average,10,yes,93.2
+S1101,18,male,3.6,3.0,1.9,no,78.1,4.5,good,6,bachelor,average,6,no,74.0
+S1102,18,male,4.3,4.0,0.8,no,100.0,7.5,fair,0,unknown,average,1,no,60.8
+S1103,20,male,2.1,1.2,3.1,no,88.8,7.5,good,4,master,average,3,no,50.4
+S1104,18,male,3.8,3.3,2.5,no,90.0,7.6,good,5,bachelor,good,7,no,74.3
+S1105,18,male,1.4,3.9,3.9,yes,68.1,8.0,good,4,high school,average,4,yes,32.8
+S1106,22,male,3.3,0.4,0.8,no,83.3,9.1,good,6,high school,good,4,yes,82.3
+S1107,20,male,2.1,2.9,1.4,no,76.9,6.1,fair,4,unknown,average,7,no,60.4
+S1108,22,female,2.4,1.9,2.1,no,93.3,6.6,poor,4,high school,average,9,yes,60.0
+S1109,23,female,5.4,2.4,2.5,no,95.7,6.0,fair,2,high school,good,2,no,77.5
+S1110,24,male,5.1,2.9,1.6,no,64.3,6.5,fair,3,bachelor,average,9,yes,86.5
+S1111,23,female,4.4,1.9,0.8,no,84.8,8.3,good,1,high school,average,3,no,76.9
+S1112,24,female,1.9,1.7,2.8,no,96.2,4.9,fair,1,bachelor,poor,6,yes,43.9
+S1113,22,male,3.0,2.5,2.6,no,83.1,5.5,fair,0,bachelor,average,4,no,51.3
+S1114,23,female,5.3,1.2,0.8,no,92.3,8.2,fair,2,high school,average,1,no,83.3
+S1115,20,female,3.7,1.2,3.3,no,88.5,7.7,poor,5,unknown,good,9,no,82.7
+S1116,17,male,7.0,3.3,3.1,no,88.4,6.1,good,5,unknown,average,6,yes,94.8
+S1117,22,male,4.1,1.1,1.9,no,82.3,7.5,good,1,unknown,good,8,no,80.8
+S1118,24,female,3.8,3.3,1.9,no,72.8,6.9,poor,3,bachelor,good,2,yes,58.3
+S1119,21,female,3.0,3.1,2.4,yes,73.8,8.3,fair,4,high school,average,7,no,66.3
+S1120,24,male,3.7,0.4,0.9,no,92.1,6.6,fair,6,bachelor,average,6,no,87.9
+S1121,21,male,3.3,1.7,1.8,no,85.2,7.7,poor,0,high school,good,2,no,60.5
+S1122,18,male,4.6,3.9,0.0,no,83.6,9.7,poor,3,high school,good,2,no,84.8
+S1123,23,female,4.9,1.3,2.8,no,80.8,7.2,good,1,bachelor,average,4,no,77.0
+S1124,21,female,2.3,1.9,0.1,no,81.9,6.6,fair,2,bachelor,average,4,no,61.7
+S1125,24,male,1.5,3.1,3.5,no,95.5,7.4,fair,0,high school,average,3,no,44.0
+S1126,18,male,0.7,3.4,1.4,yes,81.6,6.1,poor,1,high school,poor,8,no,42.4
+S1127,17,female,4.3,2.2,1.6,no,71.6,9.4,good,5,bachelor,good,7,no,88.0
+S1128,20,male,1.8,1.8,1.1,no,92.4,6.7,good,0,high school,good,2,no,48.7
+S1129,20,male,0.3,4.2,1.5,no,83.0,6.2,good,1,high school,average,3,yes,26.8
+S1130,20,female,4.1,4.6,3.4,no,85.3,5.5,poor,5,bachelor,good,10,no,81.6
+S1131,21,female,7.2,3.7,0.0,no,100.0,7.8,good,6,high school,good,9,no,100.0
+S1132,17,female,3.5,2.6,3.2,yes,84.8,7.5,fair,5,bachelor,average,5,yes,74.0
+S1133,21,female,4.8,1.5,2.2,no,87.9,5.9,fair,4,bachelor,poor,2,yes,78.4
+S1134,23,male,3.6,1.5,0.5,no,73.2,7.2,fair,2,bachelor,good,3,no,70.7
+S1135,21,male,3.4,3.1,0.6,no,82.8,4.7,fair,4,bachelor,good,8,no,74.3
+S1136,17,female,4.9,3.0,3.6,no,91.1,6.7,good,1,bachelor,good,4,no,67.6
+S1137,17,male,3.1,4.2,0.8,no,69.4,7.0,good,6,bachelor,poor,2,no,64.7
+S1138,23,male,3.9,3.3,0.5,no,87.0,8.5,fair,3,master,average,2,no,64.1
+S1139,17,male,4.0,0.7,3.1,no,86.0,5.6,good,6,high school,poor,6,no,83.5
+S1140,24,male,2.5,3.8,2.2,no,85.4,5.0,good,6,high school,good,8,no,63.4
+S1141,17,male,5.0,1.3,0.8,no,95.4,5.4,good,6,bachelor,good,7,no,96.2
+S1142,20,male,3.2,2.0,2.0,no,88.3,4.9,fair,4,bachelor,poor,4,yes,65.4
+S1143,24,male,2.4,2.8,0.7,no,99.8,8.1,fair,3,unknown,good,2,no,62.0
+S1144,24,male,4.3,4.9,3.0,no,75.1,8.4,fair,5,master,good,9,yes,74.0
+S1145,23,female,2.2,6.2,3.0,no,86.4,6.9,good,1,unknown,good,4,no,46.7
+S1146,19,female,3.5,3.2,2.4,no,85.8,8.0,poor,2,bachelor,good,9,no,75.5
+S1147,19,female,3.5,2.3,2.2,no,74.3,6.7,fair,3,bachelor,poor,5,yes,78.1
+S1148,17,female,5.1,3.1,3.7,no,94.6,6.4,fair,1,master,good,7,no,85.2
+S1149,24,female,4.2,3.6,1.8,yes,100.0,6.1,fair,3,unknown,poor,5,no,75.4
+S1150,19,male,3.5,2.1,0.5,yes,84.8,6.1,good,4,bachelor,average,2,no,64.2
+S1151,19,female,4.7,4.7,2.3,no,90.1,4.6,good,1,high school,good,6,no,69.7
+S1152,17,female,5.6,2.8,4.1,no,85.8,6.8,good,4,high school,good,7,no,90.3
+S1153,19,female,4.3,3.1,0.7,no,77.9,6.5,good,0,unknown,average,6,no,81.4
+S1154,21,male,3.5,3.3,1.4,no,66.8,7.4,fair,1,bachelor,good,3,no,65.0
+S1155,18,male,1.5,3.0,2.3,no,77.9,6.6,fair,3,high school,good,10,no,57.3
+S1156,23,male,1.9,3.5,1.7,yes,71.1,6.3,fair,0,high school,good,8,no,57.7
+S1157,18,male,3.0,1.8,0.7,no,100.0,5.5,poor,4,bachelor,poor,3,no,56.7
+S1158,17,female,2.6,1.8,3.0,no,83.8,6.6,fair,4,bachelor,good,5,yes,62.3
+S1159,20,female,3.2,1.2,4.4,no,81.5,7.4,good,3,bachelor,average,9,no,77.9
+S1160,23,male,3.6,3.0,2.0,no,93.9,5.1,fair,0,master,average,5,no,65.2
+S1161,17,other,4.3,3.4,0.8,no,73.8,6.6,good,6,high school,average,7,no,76.8
+S1162,24,female,3.4,3.0,0.1,no,77.3,6.8,fair,5,master,average,7,no,83.8
+S1163,20,male,4.2,4.5,2.1,no,85.7,5.6,poor,2,master,good,5,no,70.6
+S1164,18,male,3.6,2.5,3.0,no,95.3,5.8,poor,3,high school,average,2,yes,63.1
+S1165,17,male,0.5,3.3,2.3,no,90.0,6.8,fair,4,high school,good,5,no,39.0
+S1166,24,male,2.1,1.2,1.8,no,87.5,5.1,fair,1,high school,average,7,no,66.7
+S1167,23,male,3.3,2.0,1.2,yes,85.8,6.9,poor,0,high school,good,7,no,72.2
+S1168,23,male,1.7,3.3,0.6,no,89.0,5.4,fair,5,bachelor,good,4,yes,50.1
+S1169,22,male,4.4,3.5,2.7,yes,87.0,7.8,fair,2,bachelor,good,1,no,62.4
+S1170,24,male,5.8,2.1,2.8,no,74.7,9.3,fair,1,bachelor,good,6,no,96.6
+S1171,21,female,5.3,2.4,0.1,no,85.5,5.5,good,0,bachelor,good,3,yes,85.8
+S1172,19,male,3.2,0.7,3.5,no,74.3,7.1,good,5,high school,good,5,no,68.3
+S1173,20,female,5.7,2.1,2.4,no,85.8,5.6,fair,3,master,good,4,yes,83.8
+S1174,24,male,3.7,3.6,3.3,yes,80.2,7.7,good,5,high school,poor,2,no,69.3
+S1175,22,other,3.0,3.2,0.3,no,100.0,5.0,good,3,master,good,7,no,65.3
+S1176,19,male,2.6,3.1,0.3,no,84.6,7.1,good,6,high school,average,5,yes,77.5
+S1177,19,male,3.0,2.6,1.6,no,71.0,5.5,fair,0,master,average,7,yes,55.0
+S1178,17,other,2.9,2.5,2.4,yes,83.7,6.3,poor,5,unknown,good,9,no,65.2
+S1179,19,female,3.8,1.7,3.8,no,90.2,5.3,good,2,high school,average,4,no,58.1
+S1180,21,female,3.7,3.3,2.6,yes,100.0,7.5,fair,5,unknown,good,5,no,69.2
+S1181,23,male,3.5,3.0,1.5,yes,79.1,5.5,good,0,bachelor,average,9,no,67.4
+S1182,22,male,4.2,3.1,0.7,no,69.2,7.2,good,1,master,poor,10,no,79.9
+S1183,19,female,5.3,1.9,3.2,no,93.2,6.1,fair,1,high school,average,4,yes,85.7
+S1184,17,female,4.9,0.0,0.7,no,71.2,6.4,fair,5,master,poor,5,no,96.2
+S1185,21,female,1.3,3.8,3.6,yes,80.6,6.7,fair,5,bachelor,good,5,no,40.4
+S1186,18,female,0.0,1.9,1.5,no,82.4,5.6,fair,3,bachelor,average,8,no,55.2
+S1187,23,male,4.9,1.5,3.5,no,84.3,6.8,fair,0,bachelor,average,4,no,73.8
+S1188,23,female,1.4,3.3,2.5,no,91.9,8.3,fair,3,high school,poor,4,yes,46.5
+S1189,22,male,3.2,2.0,1.6,no,78.2,5.6,fair,2,high school,average,7,yes,60.5
+S1190,23,male,1.7,3.8,1.2,no,82.3,7.9,poor,6,master,good,5,no,55.4
+S1191,19,male,0.8,3.2,1.4,no,84.9,8.3,good,1,master,average,6,no,45.1
+S1192,17,female,4.3,3.3,2.3,no,86.5,5.5,poor,4,master,good,6,no,69.4
+S1193,23,male,4.6,0.9,1.9,no,86.0,4.8,good,4,master,good,6,no,81.3
+S1194,23,male,2.6,4.0,1.1,no,89.4,6.9,good,0,high school,good,10,no,66.6
+S1195,18,female,0.0,2.8,1.6,no,93.4,5.8,fair,0,bachelor,good,5,no,26.7
+S1196,18,male,2.7,2.1,1.9,no,88.9,8.7,good,4,high school,poor,5,no,64.5
+S1197,20,female,4.1,2.7,0.0,no,89.5,6.5,fair,0,master,average,9,yes,87.1
+S1198,21,male,1.3,0.4,2.3,yes,69.2,5.5,good,1,high school,good,8,yes,42.2
+S1199,19,female,3.8,3.0,0.7,no,85.5,5.1,fair,2,bachelor,good,4,no,61.6
+S1200,23,female,3.5,1.3,0.5,no,89.8,7.8,fair,2,bachelor,good,7,no,81.9
+S1201,24,male,4.4,0.9,0.0,no,92.3,5.8,fair,3,high school,good,8,no,96.5
+S1202,23,male,3.7,0.7,0.0,no,78.1,6.6,fair,1,unknown,average,9,no,85.1
+S1203,17,male,2.0,3.8,0.3,no,78.4,7.6,fair,6,master,poor,5,no,58.5
+S1204,20,male,5.3,1.7,1.0,no,79.3,5.9,fair,0,bachelor,good,3,yes,78.4
+S1205,21,other,3.3,4.3,3.9,no,90.4,6.4,fair,0,high school,good,4,no,56.4
+S1206,24,male,3.5,1.9,1.2,no,95.3,6.5,poor,6,bachelor,average,10,yes,92.6
+S1207,20,female,2.1,0.5,2.0,no,80.9,7.3,poor,3,bachelor,good,6,yes,62.3
+S1208,22,male,2.8,1.2,2.2,yes,94.1,7.2,fair,3,high school,average,10,no,75.8
+S1209,21,female,2.2,4.0,1.9,no,86.2,6.2,poor,0,high school,average,5,yes,47.1
+S1210,23,female,3.2,2.3,1.7,yes,83.8,6.6,poor,0,master,good,9,no,66.3
+S1211,23,female,6.1,1.8,0.5,no,82.9,6.1,good,6,bachelor,good,3,yes,98.3
+S1212,21,male,1.4,2.7,3.4,no,92.5,4.7,poor,1,bachelor,average,2,yes,29.7
+S1213,23,male,1.1,3.1,3.8,no,88.3,6.8,good,6,bachelor,poor,6,no,45.5
+S1214,19,male,5.7,3.8,0.0,no,100.0,8.8,fair,3,unknown,average,7,no,100.0
+S1215,21,female,3.2,4.2,0.7,no,76.5,5.4,good,6,high school,good,5,yes,67.5
+S1216,20,female,2.5,2.1,1.5,no,90.2,5.6,fair,6,high school,average,1,yes,60.3
+S1217,21,other,5.1,0.9,0.7,no,79.7,5.5,fair,6,high school,good,3,no,87.0
+S1218,24,male,2.6,2.0,2.4,no,76.3,7.4,fair,1,bachelor,good,3,no,48.5
+S1219,23,female,6.2,2.8,1.0,no,84.9,7.0,fair,5,master,good,4,no,100.0
+S1220,19,female,4.5,1.3,4.2,no,86.4,6.3,fair,0,high school,average,10,no,82.1
+S1221,19,male,2.8,1.4,3.1,no,100.0,5.4,poor,4,high school,good,6,yes,63.7
+S1222,22,male,6.7,2.9,2.0,no,83.2,6.6,good,6,bachelor,average,5,no,100.0
+S1223,20,female,2.6,2.4,2.9,no,73.7,4.6,fair,4,master,average,1,no,41.9
+S1224,18,female,4.6,2.5,3.0,no,87.7,6.7,fair,5,bachelor,poor,6,no,72.7
+S1225,18,female,3.9,1.6,1.2,no,64.3,7.5,good,0,master,average,9,yes,74.3
+S1226,21,male,5.5,2.2,0.9,yes,84.1,5.0,fair,3,bachelor,good,1,no,88.7
+S1227,22,female,5.8,1.4,1.9,no,85.2,4.7,good,4,bachelor,average,8,yes,96.6
+S1228,17,male,3.5,3.6,2.7,no,92.9,8.4,fair,3,high school,average,8,yes,72.6
+S1229,21,male,2.4,3.7,2.0,no,94.7,5.8,good,4,high school,good,3,yes,52.4
+S1230,22,male,4.2,0.3,0.1,no,80.0,7.9,poor,3,high school,poor,9,yes,100.0
+S1231,20,female,2.5,1.4,0.9,no,83.5,6.3,good,6,bachelor,good,8,no,73.1
+S1232,20,female,6.5,0.7,1.7,no,77.3,6.3,good,4,master,average,3,no,100.0
+S1233,20,female,3.7,1.7,1.7,no,73.7,7.0,fair,3,master,poor,10,yes,80.8
+S1234,20,male,3.0,2.4,4.0,no,88.1,5.4,poor,5,high school,good,5,no,62.9
+S1235,20,female,3.8,0.8,0.3,no,72.3,6.7,fair,1,high school,poor,3,no,71.5
+S1236,22,male,1.5,1.4,2.4,no,80.9,6.0,good,3,high school,good,5,no,46.2
+S1237,22,female,2.0,1.3,3.4,yes,75.0,4.9,fair,1,high school,average,9,no,53.8
+S1238,19,male,5.3,2.7,4.3,no,90.5,6.9,fair,1,bachelor,poor,4,yes,74.2
+S1239,24,male,2.5,2.6,1.4,no,100.0,6.2,poor,0,master,poor,6,no,52.5
+S1240,18,male,1.9,1.6,2.3,no,72.0,6.3,fair,6,master,poor,3,no,51.2
+S1241,23,male,4.3,2.7,2.4,yes,66.5,5.0,fair,5,bachelor,poor,3,no,60.6
+S1242,20,female,5.3,1.8,2.0,no,83.8,8.4,good,1,bachelor,good,5,no,91.5
+S1243,17,female,4.6,2.2,1.7,no,85.2,7.6,fair,2,bachelor,average,8,no,87.3
+S1244,23,male,5.0,4.5,2.3,no,87.2,7.7,good,6,high school,average,8,no,98.0
+S1245,22,female,2.4,4.1,0.0,no,80.5,6.1,fair,1,bachelor,average,3,yes,47.9
+S1246,17,male,1.4,0.9,2.6,yes,83.0,4.4,poor,3,bachelor,good,8,no,51.0
+S1247,17,female,5.8,3.5,1.9,no,88.7,8.8,fair,1,bachelor,good,8,yes,90.0
+S1248,17,female,3.0,3.5,1.6,no,95.4,6.4,fair,3,high school,good,3,no,54.1
+S1249,19,female,3.1,1.1,4.1,no,65.4,5.6,good,3,high school,good,10,yes,58.4
+S1250,22,male,5.5,3.5,1.1,yes,81.3,7.0,good,2,high school,average,10,no,100.0
+S1251,17,female,4.3,4.3,1.4,no,87.1,7.9,fair,1,master,average,2,no,65.2
+S1252,20,female,4.2,1.2,4.0,no,75.8,6.5,fair,1,high school,good,10,no,85.3
+S1253,21,male,6.7,1.4,0.9,no,100.0,8.0,fair,4,bachelor,good,2,no,93.8
+S1254,17,male,2.5,3.7,1.2,yes,78.6,7.8,good,6,bachelor,average,9,no,78.8
+S1255,19,female,4.9,2.8,1.6,no,84.6,5.2,good,4,high school,average,7,no,85.0
+S1256,23,female,3.6,3.2,2.7,no,90.6,5.7,good,0,bachelor,good,6,no,64.5
+S1257,22,female,3.9,2.9,2.0,no,79.1,7.6,fair,3,master,good,7,no,71.0
+S1258,24,female,5.8,3.0,0.4,no,66.5,3.2,fair,2,high school,average,8,no,90.8
+S1259,19,female,4.3,0.9,1.2,no,80.7,6.3,fair,4,master,good,1,no,72.6
+S1260,17,male,4.3,3.8,1.1,no,95.3,4.8,fair,1,high school,average,8,no,70.9
+S1261,22,male,5.1,3.9,1.7,yes,81.6,5.9,fair,0,unknown,poor,3,yes,65.1
+S1262,21,male,3.0,2.2,2.3,no,76.5,6.1,poor,2,master,average,3,no,49.1
+S1263,17,female,2.2,2.4,2.3,yes,94.3,6.1,poor,5,bachelor,average,6,no,62.7
+S1264,19,male,1.9,0.7,0.0,no,81.7,5.8,good,1,master,poor,4,no,51.5
+S1265,18,female,0.6,3.1,3.0,no,79.9,5.2,good,1,bachelor,good,4,no,18.4
+S1266,20,female,6.6,3.2,2.1,no,86.5,9.3,fair,5,master,average,4,yes,100.0
+S1267,24,female,1.8,2.4,3.3,yes,92.7,8.7,fair,3,bachelor,good,10,no,53.3
+S1268,23,male,3.2,3.8,2.3,no,100.0,5.1,fair,3,bachelor,poor,9,no,76.1
+S1269,19,female,3.1,2.1,3.0,no,93.3,8.4,good,4,bachelor,average,8,no,85.6
+S1270,22,male,4.0,3.2,2.3,yes,96.6,6.0,good,4,high school,good,3,yes,63.0
+S1271,24,female,4.7,1.3,3.3,yes,79.9,6.7,good,1,master,good,1,no,73.6
+S1272,24,male,4.8,2.5,2.4,yes,74.7,6.4,good,6,high school,good,1,no,76.2
+S1273,24,male,2.6,2.3,1.7,no,85.6,5.7,fair,1,bachelor,good,1,yes,45.5
+S1274,17,female,3.2,2.8,4.3,no,86.1,7.7,fair,4,high school,average,4,yes,58.6
+S1275,20,male,3.9,2.1,2.8,no,74.2,6.7,fair,5,bachelor,average,6,no,77.8
+S1276,17,male,3.1,2.3,2.4,yes,83.2,5.9,fair,4,high school,good,4,yes,61.5
+S1277,22,female,5.9,3.5,0.4,no,89.0,4.9,good,1,unknown,good,3,no,71.4
+S1278,17,female,4.2,2.0,0.4,no,88.6,5.4,fair,2,master,good,8,yes,93.9
+S1279,18,female,4.6,0.6,2.1,no,90.0,4.5,poor,1,high school,good,8,no,85.9
+S1280,20,female,4.5,4.6,2.0,no,87.9,6.5,fair,2,bachelor,good,6,no,73.8
+S1281,20,female,5.3,4.2,1.1,yes,79.9,5.1,good,2,high school,average,9,no,83.3
+S1282,22,male,3.8,0.9,2.0,yes,79.9,6.2,fair,1,unknown,good,10,no,79.7
+S1283,23,male,1.6,3.3,3.5,yes,73.0,8.1,good,6,high school,good,1,no,47.1
+S1284,18,male,4.1,1.9,2.6,no,100.0,7.9,fair,6,bachelor,good,8,no,91.9
+S1285,19,female,2.5,2.8,0.5,yes,85.1,6.5,poor,0,unknown,poor,6,yes,60.6
+S1286,17,female,2.7,2.9,1.7,no,82.8,6.4,fair,4,master,average,1,no,46.6
+S1287,21,male,4.4,2.2,0.9,no,75.7,8.8,good,6,high school,poor,4,yes,84.2
+S1288,17,male,5.4,1.6,1.4,no,100.0,7.1,fair,3,high school,average,5,no,95.5
+S1289,24,female,3.5,1.7,1.3,no,74.3,6.1,good,1,high school,good,7,yes,73.5
+S1290,17,male,4.0,1.4,1.3,no,80.7,4.8,fair,2,unknown,poor,8,no,75.9
+S1291,19,female,6.1,1.5,0.4,no,89.2,7.0,poor,1,bachelor,average,9,no,100.0
+S1292,17,female,3.9,2.4,1.7,yes,91.0,7.5,good,4,master,average,6,yes,74.2
+S1293,18,female,7.4,1.6,1.2,no,94.6,5.7,fair,5,bachelor,good,10,yes,100.0
+S1294,18,male,4.3,3.3,0.0,no,100.0,6.8,fair,6,high school,average,9,no,94.9
+S1295,20,female,0.9,4.3,4.1,no,90.1,6.1,good,6,high school,average,4,no,27.6
+S1296,22,female,4.6,1.8,3.0,no,74.4,6.3,fair,6,high school,average,8,no,86.2
+S1297,23,female,4.1,2.8,1.4,no,82.4,3.5,good,2,master,average,3,no,60.1
+S1298,21,female,5.4,3.1,1.8,no,88.1,6.2,poor,3,high school,average,4,yes,91.3
+S1299,24,female,4.5,3.1,0.5,no,100.0,7.7,fair,3,bachelor,average,10,no,93.8
+S1300,17,female,3.3,2.6,3.7,no,71.0,5.7,poor,6,high school,good,4,yes,61.6
+S1301,17,male,1.7,3.4,3.9,yes,97.0,6.6,good,3,high school,average,6,no,41.7
+S1302,19,female,3.2,3.1,2.0,no,86.8,5.6,fair,5,high school,poor,9,no,74.5
+S1303,22,female,2.2,1.0,2.9,no,93.4,6.9,good,6,unknown,good,6,no,63.7
+S1304,18,male,2.6,3.5,2.0,no,84.0,6.2,good,0,bachelor,average,1,no,39.6
+S1305,21,female,4.4,3.6,0.3,no,76.6,5.4,fair,2,high school,good,5,yes,87.5
+S1306,20,female,6.0,1.6,1.3,no,92.5,8.1,fair,5,bachelor,average,9,no,100.0
+S1307,18,female,4.1,2.5,1.9,yes,91.5,7.6,fair,2,unknown,good,5,no,75.4
+S1308,24,male,1.7,3.3,1.3,no,94.7,5.8,fair,6,master,good,6,yes,61.5
+S1309,22,male,4.2,2.2,1.6,no,84.9,7.1,fair,5,high school,good,3,yes,73.3
+S1310,24,other,5.3,3.8,1.7,no,79.0,7.1,good,6,master,average,8,no,96.3
+S1311,23,female,2.6,5.3,1.7,yes,69.4,7.3,good,5,bachelor,average,10,no,67.0
+S1312,20,male,3.3,1.6,1.9,no,93.2,4.5,good,6,master,average,4,no,70.1
+S1313,23,female,3.5,0.8,0.6,no,89.2,7.7,good,0,high school,good,4,no,84.2
+S1314,19,female,2.3,2.9,1.0,no,75.3,5.8,good,2,bachelor,good,5,yes,48.9
+S1315,24,female,4.5,3.4,0.4,no,79.6,6.1,fair,5,high school,poor,10,no,98.8
+S1316,19,female,3.3,2.2,2.9,yes,80.3,9.7,good,0,high school,poor,9,no,76.1
+S1317,17,male,4.1,4.2,0.0,no,70.2,6.9,good,1,high school,average,8,yes,80.4
+S1318,23,male,2.2,0.9,3.1,no,76.8,6.0,fair,6,high school,poor,7,no,64.1
+S1319,22,male,2.8,3.3,3.3,no,73.7,3.9,good,4,master,average,5,yes,59.4
+S1320,24,female,4.6,1.8,1.5,no,80.9,8.2,fair,5,unknown,poor,9,yes,94.2
+S1321,21,male,2.9,4.6,0.0,yes,77.6,4.9,good,3,bachelor,good,9,yes,67.8
+S1322,20,male,6.1,4.9,1.4,no,68.7,5.3,good,0,bachelor,good,10,no,96.1
+S1323,18,male,2.9,1.6,1.7,no,100.0,6.1,good,0,bachelor,good,10,no,70.2
+S1324,22,female,3.8,1.8,0.7,no,97.5,8.2,fair,5,bachelor,average,2,no,84.2
+S1325,22,female,4.9,3.5,1.2,no,77.2,7.4,good,0,high school,good,4,no,75.4
+S1326,19,male,1.4,2.0,3.5,no,87.7,6.3,fair,1,bachelor,good,8,no,41.7
+S1327,23,male,0.9,2.4,2.5,no,89.2,6.9,fair,0,high school,poor,1,no,23.1
+S1328,24,female,1.2,2.5,0.8,yes,96.9,5.8,good,4,master,good,5,no,50.3
+S1329,24,male,5.4,0.2,0.0,no,76.8,6.7,fair,4,bachelor,average,8,no,100.0
+S1330,17,male,2.7,2.5,1.4,no,95.9,6.6,good,6,master,average,2,no,52.2
+S1331,17,male,7.3,1.7,1.6,no,79.5,7.7,fair,6,unknown,average,2,yes,100.0
+S1332,20,male,2.7,1.9,2.3,no,71.6,7.7,fair,3,high school,poor,8,no,71.2
+S1333,19,male,3.8,4.2,1.2,no,92.2,7.1,good,1,high school,good,10,no,72.3
+S1334,22,female,5.8,1.0,2.4,no,97.9,6.1,fair,4,unknown,average,9,no,100.0
+S1335,24,male,6.5,3.5,3.9,no,100.0,7.4,poor,5,high school,average,7,yes,100.0
+S1336,21,female,6.6,2.2,2.7,no,73.0,6.4,good,2,bachelor,poor,8,yes,100.0
+S1337,19,male,5.3,2.2,1.7,no,92.0,5.2,fair,2,high school,good,5,no,93.1
+S1338,20,female,5.0,3.4,1.6,yes,80.9,6.0,good,2,bachelor,average,1,yes,67.7
+S1339,20,female,4.4,2.9,1.4,no,92.8,6.6,fair,6,master,good,4,yes,77.9
+S1340,19,male,4.7,3.2,3.1,yes,70.3,7.6,fair,5,bachelor,good,2,no,80.3
+S1341,20,female,2.7,3.7,1.1,no,72.4,6.3,fair,0,high school,average,3,no,44.3
+S1342,19,male,2.3,2.1,1.8,no,77.2,5.0,fair,5,high school,average,3,no,54.7
+S1343,18,other,3.5,1.8,1.9,no,85.8,6.6,fair,0,high school,good,9,no,85.0
+S1344,19,male,3.2,1.2,1.2,no,78.6,6.6,fair,2,high school,poor,10,yes,81.7
+S1345,23,male,2.8,1.5,0.3,no,91.6,6.7,fair,3,bachelor,poor,4,no,71.6
+S1346,19,male,4.5,6.0,2.2,yes,95.3,7.6,poor,3,high school,good,2,yes,73.7
+S1347,20,other,4.9,4.0,1.7,no,91.0,7.7,fair,0,master,average,3,no,77.0
+S1348,24,female,3.6,0.9,2.4,no,100.0,5.8,poor,2,bachelor,average,3,no,72.3
+S1349,23,female,5.7,0.9,1.2,no,89.2,5.8,poor,5,bachelor,average,7,no,100.0
+S1350,20,male,1.8,3.1,3.1,no,72.8,5.3,good,3,high school,average,8,no,54.0
+S1351,17,female,3.2,3.2,0.8,no,98.6,7.3,good,0,high school,good,6,no,70.4
+S1352,17,male,2.4,3.2,3.7,no,78.9,8.2,good,5,bachelor,good,4,yes,47.0
+S1353,24,female,0.7,2.2,0.0,no,94.1,6.1,fair,2,high school,good,6,no,48.7
+S1354,24,male,3.4,2.3,2.3,no,100.0,6.2,good,1,high school,good,1,no,47.6
+S1355,23,male,3.3,2.9,2.3,yes,89.6,8.3,good,2,high school,average,10,no,81.1
+S1356,18,male,5.8,2.6,0.9,yes,70.0,7.1,good,6,high school,average,8,no,100.0
+S1357,24,male,4.4,0.0,2.3,no,75.8,7.0,fair,2,bachelor,average,1,no,81.9
+S1358,17,female,2.0,2.2,3.2,no,98.2,5.1,good,5,high school,average,5,no,56.3
+S1359,19,male,6.3,1.5,0.0,no,83.3,7.3,good,5,bachelor,good,2,yes,100.0
+S1360,20,female,5.3,2.7,2.4,yes,85.8,5.4,good,4,high school,good,6,no,81.0
+S1361,17,male,4.4,6.1,0.0,no,92.6,5.1,poor,4,bachelor,average,9,yes,84.9
+S1362,17,female,3.2,2.9,0.7,no,92.0,6.1,fair,5,master,poor,5,no,67.9
+S1363,18,male,2.1,2.1,3.6,no,87.8,5.8,fair,5,master,poor,4,no,56.9
+S1364,23,male,2.9,3.6,1.2,no,82.9,6.2,fair,1,high school,average,2,no,45.9
+S1365,23,female,5.1,3.1,0.5,yes,81.9,4.8,good,1,unknown,poor,3,no,76.0
+S1366,22,male,6.3,3.0,1.6,no,93.6,7.7,poor,2,high school,average,6,yes,94.8
+S1367,18,male,5.8,3.2,4.1,no,90.5,7.9,poor,6,bachelor,good,8,no,99.3
+S1368,19,female,2.8,5.0,0.0,yes,82.4,4.2,fair,3,bachelor,good,8,no,71.0
+S1369,23,female,1.8,1.1,0.6,yes,95.8,7.7,poor,6,bachelor,average,5,no,70.9
+S1370,20,male,3.7,3.1,3.4,yes,83.7,5.5,fair,1,high school,average,5,yes,59.8
+S1371,24,male,0.8,1.4,3.8,yes,76.5,7.5,good,2,bachelor,average,10,no,36.0
+S1372,18,female,4.0,3.2,1.7,no,77.4,6.4,fair,6,high school,good,3,no,68.4
+S1373,24,male,3.3,1.4,0.4,no,75.2,6.5,poor,0,bachelor,good,7,yes,72.9
+S1374,17,male,2.8,2.0,4.1,yes,82.3,6.3,fair,4,high school,good,6,no,57.3
+S1375,20,male,1.1,2.1,3.6,yes,97.3,8.0,fair,6,bachelor,average,1,yes,50.3
+S1376,20,female,4.3,3.7,2.5,no,76.9,5.0,poor,3,unknown,good,4,no,65.7
+S1377,17,female,2.7,3.6,0.9,no,86.9,7.2,good,2,high school,poor,6,yes,67.9
+S1378,18,male,1.7,1.0,1.7,no,78.4,7.8,good,6,bachelor,good,6,no,63.6
+S1379,17,male,0.0,2.6,1.6,no,82.4,7.4,good,5,high school,average,3,no,32.9
+S1380,24,male,3.5,1.6,2.2,no,69.9,9.3,good,0,bachelor,average,6,no,67.7
+S1381,22,female,6.2,1.0,3.4,no,82.8,5.9,poor,4,bachelor,good,10,no,100.0
+S1382,20,male,6.0,2.2,2.8,yes,83.1,7.6,good,0,bachelor,average,6,no,96.8
+S1383,21,male,2.8,2.1,0.6,no,90.4,6.4,good,2,high school,poor,9,yes,71.0
+S1384,21,female,2.6,5.4,3.3,no,87.2,8.0,good,1,high school,poor,9,no,59.8
+S1385,24,male,4.2,3.0,2.1,no,73.0,6.5,poor,4,bachelor,poor,2,no,64.2
+S1386,19,female,2.0,0.8,2.6,no,95.8,6.0,good,0,high school,poor,4,no,45.2
+S1387,23,male,4.0,1.8,3.4,no,87.1,8.1,good,1,bachelor,poor,9,yes,82.9
+S1388,17,male,4.6,3.7,0.6,no,87.0,5.9,good,3,high school,average,4,yes,73.2
+S1389,17,male,5.3,5.0,1.8,no,84.9,4.8,poor,2,high school,average,8,no,79.6
+S1390,19,female,3.3,0.6,1.2,yes,79.8,5.9,good,2,high school,good,10,no,73.0
+S1391,19,female,3.2,0.2,0.1,yes,87.2,7.2,good,4,unknown,average,3,no,72.6
+S1392,24,female,2.2,4.7,2.2,no,89.8,8.2,good,0,high school,poor,3,no,45.2
+S1393,24,male,2.3,3.0,4.6,no,67.5,6.6,fair,3,bachelor,average,9,no,51.8
+S1394,19,female,3.2,1.5,0.0,no,79.6,8.1,good,5,bachelor,good,10,no,92.0
+S1395,20,male,4.1,3.1,1.8,no,82.5,4.9,fair,4,high school,good,8,no,77.8
+S1396,24,male,4.9,0.0,2.5,yes,87.6,6.0,fair,5,master,average,1,no,97.2
+S1397,22,female,2.3,2.5,1.9,yes,96.9,6.2,fair,4,bachelor,good,10,yes,71.9
+S1398,24,male,5.7,2.9,1.7,no,77.3,6.4,good,0,master,good,2,yes,69.1
+S1399,17,male,3.1,3.6,0.4,no,80.0,6.6,poor,3,bachelor,good,3,yes,59.6
+S1400,24,male,3.5,1.3,2.1,no,79.9,7.3,fair,0,bachelor,good,2,no,60.4
+S1401,20,male,2.4,2.6,1.0,no,77.0,6.0,good,2,unknown,good,3,yes,48.3
+S1402,19,male,0.0,1.4,0.0,no,81.5,6.7,good,5,high school,good,8,yes,50.1
+S1403,17,female,4.8,2.8,3.1,no,92.7,6.4,fair,1,unknown,good,6,no,74.9
+S1404,24,male,4.6,1.4,2.9,yes,74.5,5.4,good,6,bachelor,average,7,yes,85.6
+S1405,20,female,3.1,2.0,1.9,no,89.3,6.4,good,2,high school,good,10,yes,65.4
+S1406,22,female,3.6,1.3,2.1,no,68.0,6.3,poor,2,bachelor,good,10,yes,82.4
+S1407,24,male,4.3,3.3,3.0,no,79.4,6.3,fair,5,high school,poor,6,yes,67.3
+S1408,20,male,1.2,3.5,2.0,no,81.7,6.5,poor,4,bachelor,good,1,no,34.3
+S1409,22,male,2.7,2.2,2.8,no,100.0,6.6,fair,2,high school,average,3,no,53.0
+S1410,19,female,4.7,2.5,1.5,no,82.3,6.0,fair,6,high school,average,1,no,78.0
+S1411,24,male,1.6,0.8,3.2,yes,63.0,8.0,good,3,high school,good,10,no,58.2
+S1412,22,female,3.9,2.1,2.2,no,65.0,5.1,good,2,high school,average,9,no,73.7
+S1413,17,male,1.5,2.4,2.0,yes,85.3,5.6,poor,3,high school,average,9,no,60.3
+S1414,19,female,4.2,5.6,0.4,no,91.1,9.8,poor,0,bachelor,poor,5,yes,78.7
+S1415,17,male,3.4,1.2,2.1,yes,88.8,5.3,fair,4,unknown,average,4,yes,68.3
+S1416,21,male,1.1,4.3,0.9,no,86.7,4.9,fair,3,high school,average,9,no,49.9
+S1417,18,female,5.2,3.7,1.1,no,96.6,7.4,fair,2,bachelor,average,9,yes,100.0
+S1418,24,female,2.4,2.8,0.9,no,79.6,4.0,good,4,unknown,average,3,yes,54.7
+S1419,22,male,2.3,4.6,0.6,no,93.9,6.2,good,6,master,good,5,no,58.7
+S1420,18,female,3.8,2.9,4.1,yes,68.7,9.1,fair,4,master,good,3,no,70.8
+S1421,18,female,5.2,3.0,3.3,no,76.0,4.6,good,3,unknown,poor,10,yes,87.1
+S1422,22,female,2.0,2.4,3.9,no,66.9,4.1,fair,3,high school,good,2,yes,29.5
+S1423,19,female,3.6,4.0,0.5,no,82.3,4.7,good,1,high school,poor,1,no,53.2
+S1424,24,male,4.1,3.8,1.9,yes,84.5,7.6,fair,1,bachelor,poor,10,no,73.0
+S1425,21,male,4.5,1.7,0.4,no,86.1,7.8,poor,4,bachelor,poor,2,yes,71.1
+S1426,17,male,3.8,0.9,1.0,no,85.6,5.9,good,5,bachelor,good,8,no,80.9
+S1427,20,female,2.9,2.3,0.8,yes,75.7,7.3,fair,5,bachelor,good,8,no,75.1
+S1428,17,female,2.3,1.5,3.2,no,83.1,8.2,good,1,high school,average,3,no,52.4
+S1429,20,male,3.6,2.4,1.4,no,70.0,8.6,fair,2,bachelor,average,7,no,67.6
+S1430,17,male,1.9,4.0,3.0,no,98.6,6.2,poor,0,bachelor,average,7,yes,35.7
+S1431,22,female,0.0,2.0,2.5,no,82.0,3.7,poor,4,bachelor,average,2,no,29.9
+S1432,21,other,4.2,2.4,4.3,no,80.1,5.5,fair,0,master,good,9,no,70.7
+S1433,24,female,4.9,2.6,0.2,no,100.0,6.0,good,1,bachelor,average,3,yes,89.3
+S1434,20,male,0.0,3.5,3.2,no,72.6,6.2,fair,3,high school,good,2,no,26.2
+S1435,24,male,2.0,0.0,3.1,no,73.7,6.3,good,6,high school,average,3,yes,58.3
+S1436,24,male,4.4,1.8,0.7,no,74.0,7.8,good,4,high school,good,2,yes,78.4
+S1437,24,female,6.6,2.8,2.9,no,84.3,8.0,good,1,unknown,good,8,no,100.0
+S1438,23,male,3.5,3.9,2.2,no,89.3,6.3,fair,2,master,average,5,yes,66.8
+S1439,19,female,2.4,1.9,1.5,no,92.4,7.8,good,6,high school,good,3,no,63.8
+S1440,17,male,3.2,0.2,0.9,no,100.0,6.9,fair,4,bachelor,good,5,no,76.1
+S1441,24,female,5.6,3.2,1.0,no,62.5,6.6,fair,4,bachelor,average,8,no,82.7
+S1442,17,female,2.5,1.7,4.1,no,91.1,7.6,poor,5,unknown,average,7,no,65.0
+S1443,24,female,2.3,1.1,1.8,yes,79.4,6.6,fair,3,master,good,6,no,66.8
+S1444,20,male,2.8,1.8,2.7,no,79.1,9.0,poor,4,master,average,1,yes,64.9
+S1445,19,male,2.1,2.3,0.9,no,78.8,4.8,good,3,bachelor,poor,10,no,63.1
+S1446,19,male,3.7,1.8,0.9,yes,75.9,5.9,fair,1,high school,average,1,no,56.3
+S1447,22,female,5.9,0.0,3.0,no,100.0,6.3,fair,2,high school,good,1,yes,93.6
+S1448,23,female,4.0,3.6,0.3,no,93.4,7.0,good,6,high school,good,10,yes,91.9
+S1449,22,female,3.1,4.0,1.3,no,85.2,8.0,fair,6,high school,good,8,yes,74.0
+S1450,22,female,3.1,3.3,1.8,no,98.5,6.5,fair,2,bachelor,average,8,no,62.7
+S1451,22,female,1.2,1.1,1.9,no,69.9,4.8,poor,4,master,poor,7,no,58.6
+S1452,22,male,4.8,2.3,1.6,yes,71.7,7.5,good,4,bachelor,good,6,no,89.3
+S1453,22,female,3.4,2.5,2.2,no,63.2,7.4,poor,1,master,good,4,no,63.4
+S1454,21,male,3.2,3.2,2.6,yes,78.0,4.2,fair,5,bachelor,poor,1,no,46.7
+S1455,19,male,8.3,3.3,2.6,yes,86.6,6.5,fair,5,high school,average,9,no,100.0
+S1456,22,female,3.9,1.6,0.7,yes,86.0,4.6,good,5,master,poor,1,no,68.7
+S1457,24,male,2.4,2.6,1.5,no,86.5,5.7,good,3,high school,good,4,no,58.9
+S1458,19,male,2.9,3.0,3.1,no,70.9,5.4,good,5,master,good,3,no,59.0
+S1459,19,female,5.2,4.2,2.8,yes,93.0,7.5,poor,2,high school,good,7,no,77.9
+S1460,18,male,3.7,3.3,0.3,yes,87.4,6.6,fair,6,high school,good,5,no,72.3
+S1461,21,female,1.3,3.4,2.2,no,92.3,5.0,fair,6,master,poor,5,no,49.7
+S1462,22,male,4.9,2.6,0.0,yes,66.1,7.6,poor,3,bachelor,good,4,no,80.9
+S1463,17,male,2.5,4.2,1.9,yes,88.1,4.8,fair,1,master,good,1,no,44.5
+S1464,20,male,6.3,3.0,3.9,yes,73.1,6.9,fair,2,master,average,5,no,85.3
+S1465,23,male,5.1,1.5,0.8,no,81.0,5.5,fair,6,unknown,good,4,no,83.2
+S1466,24,female,2.8,4.2,0.9,no,90.3,6.1,good,2,bachelor,average,10,no,59.7
+S1467,17,male,5.4,3.3,2.6,no,85.9,7.1,fair,6,high school,good,8,no,98.1
+S1468,21,female,3.6,2.0,0.1,no,76.5,7.1,good,0,bachelor,good,2,yes,66.8
+S1469,20,male,4.8,1.9,1.1,no,85.1,8.1,fair,1,bachelor,good,8,yes,96.1
+S1470,21,female,4.2,2.9,2.5,no,69.7,6.4,fair,1,high school,good,1,no,60.4
+S1471,24,female,2.2,3.1,1.1,no,96.5,6.9,fair,0,bachelor,poor,4,no,33.8
+S1472,19,female,2.5,2.7,1.5,no,82.9,6.0,poor,3,bachelor,average,3,no,56.1
+S1473,20,male,5.0,2.9,2.6,no,96.2,6.7,poor,6,high school,average,5,no,80.6
+S1474,19,male,3.0,4.5,2.3,yes,79.7,7.0,fair,6,bachelor,good,5,no,52.6
+S1475,24,male,2.9,3.8,2.1,no,79.8,6.4,good,6,bachelor,good,5,yes,52.1
+S1476,17,female,2.1,2.7,1.4,no,77.4,4.3,good,5,master,good,4,yes,39.9
+S1477,24,male,4.1,3.6,2.2,no,93.8,6.9,poor,5,high school,poor,8,no,84.0
+S1478,17,female,6.6,1.3,1.7,no,77.9,6.9,good,5,high school,good,3,yes,97.7
+S1479,20,female,1.9,3.0,2.3,no,91.4,5.7,good,5,bachelor,good,4,no,43.3
+S1480,20,male,3.5,4.7,1.3,yes,81.2,5.0,good,5,unknown,good,1,no,55.9
+S1481,22,female,5.6,2.2,1.6,no,65.2,8.3,good,0,master,poor,7,no,84.6
+S1482,21,male,3.4,1.5,0.7,no,79.3,7.1,fair,1,unknown,poor,1,no,67.0
+S1483,22,male,4.2,1.7,1.8,no,73.2,6.2,fair,3,bachelor,poor,2,no,76.0
+S1484,21,female,1.9,1.2,0.9,no,85.3,5.1,fair,2,bachelor,good,7,yes,56.9
+S1485,22,female,4.1,1.6,0.6,no,73.1,5.5,fair,5,high school,good,1,no,77.5
+S1486,19,female,3.2,2.1,2.1,no,94.3,8.1,fair,0,unknown,good,3,no,69.4
+S1487,20,male,5.0,0.8,2.0,no,84.1,6.7,fair,6,bachelor,average,6,yes,94.6
+S1488,17,male,5.3,2.5,2.7,yes,83.2,5.8,good,3,bachelor,average,6,yes,93.4
+S1489,21,female,7.4,3.6,1.3,no,91.6,7.1,good,3,high school,good,6,yes,100.0
+S1490,24,female,4.4,1.4,2.2,no,94.6,5.5,good,3,master,good,2,yes,63.6
+S1491,21,female,4.0,4.3,2.4,no,84.8,8.3,good,0,high school,good,2,no,53.0
+S1492,17,male,3.8,3.1,2.3,no,77.3,8.1,good,2,high school,good,6,no,67.8
+S1493,22,female,3.0,3.7,0.9,no,67.3,5.9,poor,5,bachelor,average,10,no,73.9
+S1494,21,male,4.0,1.7,2.0,no,78.1,5.7,fair,3,high school,good,5,no,66.5
+S1495,23,male,3.1,3.5,2.2,no,78.8,3.4,fair,0,master,good,7,no,49.9
+S1496,19,female,3.8,1.2,1.8,no,86.1,4.7,good,6,high school,average,7,no,73.9
+S1497,20,male,5.5,3.6,0.0,no,81.5,4.9,fair,1,unknown,average,5,no,80.3
+S1498,17,female,2.0,2.7,2.0,no,91.9,6.7,good,6,high school,average,8,no,71.7
+S1499,20,male,5.2,3.2,4.2,yes,78.9,6.1,poor,0,bachelor,poor,10,no,83.3
+S1500,23,male,5.5,1.1,1.4,no,84.4,4.9,fair,0,bachelor,good,6,no,84.5
+S1501,21,female,3.3,1.4,1.0,no,96.8,6.2,good,0,bachelor,poor,5,no,74.9
+S1502,21,female,0.3,3.2,2.2,no,88.4,7.1,poor,3,unknown,average,4,yes,34.0
+S1503,24,female,2.6,1.4,2.1,yes,84.4,7.1,fair,0,high school,average,7,no,63.0
+S1504,23,female,5.4,3.1,3.1,no,79.0,4.2,fair,1,bachelor,good,4,no,77.9
+S1505,17,female,3.5,0.9,0.4,no,78.7,6.3,fair,3,unknown,average,5,yes,72.9
+S1506,24,female,2.0,3.5,2.6,no,76.5,4.8,good,6,master,good,5,no,53.2
+S1507,19,female,2.7,1.0,2.4,no,79.6,7.6,fair,1,unknown,poor,1,no,57.3
+S1508,24,male,4.8,3.2,1.6,no,92.6,7.4,fair,4,bachelor,poor,1,yes,76.6
+S1509,18,female,4.3,3.3,2.2,no,82.8,5.4,poor,6,high school,average,3,no,64.6
+S1510,17,male,3.1,1.7,2.9,yes,71.5,5.6,good,0,bachelor,average,3,yes,51.1
+S1511,18,other,2.9,3.2,2.8,no,100.0,5.9,fair,5,high school,average,2,no,63.0
+S1512,23,female,2.9,2.8,0.5,no,88.2,3.8,good,5,unknown,poor,2,yes,61.6
+S1513,22,male,2.1,1.9,2.7,yes,70.9,6.9,good,3,high school,good,6,no,62.5
+S1514,18,female,5.9,1.3,1.7,no,80.6,6.2,fair,5,high school,good,1,yes,87.1
+S1515,19,female,3.0,0.1,1.9,no,86.1,7.7,good,6,high school,poor,6,yes,82.5
+S1516,24,male,5.3,2.9,1.9,no,100.0,5.2,good,3,bachelor,poor,5,yes,80.9
+S1517,22,female,5.8,0.6,1.6,no,73.9,5.8,fair,6,bachelor,good,6,no,100.0
+S1518,24,female,5.0,2.6,3.1,no,94.8,4.7,poor,0,bachelor,good,5,no,79.6
+S1519,18,male,2.9,2.2,1.7,yes,99.0,5.3,good,2,bachelor,average,7,no,71.2
+S1520,24,female,4.1,3.3,0.6,yes,78.7,5.1,good,2,bachelor,good,1,no,62.7
+S1521,23,male,3.5,2.1,1.4,no,82.2,7.7,fair,1,high school,good,3,no,64.2
+S1522,22,female,2.1,2.1,2.0,no,74.6,5.7,fair,0,high school,good,6,yes,44.1
+S1523,23,other,4.0,3.4,3.2,no,83.0,6.6,good,5,high school,average,1,no,61.7
+S1524,18,female,1.7,2.9,2.5,no,84.6,6.0,good,0,bachelor,average,7,yes,39.9
+S1525,23,male,5.3,2.9,0.9,no,91.6,5.0,good,4,high school,poor,4,no,84.1
+S1526,19,female,2.8,3.1,4.5,no,95.9,6.3,fair,2,unknown,good,3,no,40.7
+S1527,18,female,3.8,0.7,2.1,no,77.5,7.2,good,5,bachelor,good,10,no,81.8
+S1528,18,male,3.9,3.4,3.2,no,65.3,5.1,fair,6,high school,average,9,yes,77.0
+S1529,18,female,3.1,3.2,1.6,no,84.8,7.5,fair,6,master,good,1,no,65.7
+S1530,17,male,4.4,1.3,2.4,no,87.9,5.5,good,2,master,good,8,yes,80.9
+S1531,24,female,2.8,2.2,2.7,no,87.5,5.9,good,0,unknown,good,1,yes,47.4
+S1532,17,male,4.8,2.5,3.1,yes,81.7,7.1,fair,5,high school,good,5,yes,83.0
+S1533,17,male,1.5,2.3,3.0,no,86.2,5.7,fair,1,high school,good,10,no,54.2
+S1534,19,male,3.7,2.9,2.8,no,100.0,6.5,good,6,bachelor,average,8,no,82.5
+S1535,22,female,6.4,4.2,1.5,yes,88.8,6.1,fair,0,high school,good,6,no,85.0
+S1536,24,male,2.0,3.8,1.2,no,81.3,6.7,good,1,bachelor,good,7,yes,40.4
+S1537,23,female,2.5,0.9,2.2,yes,80.0,3.6,good,5,bachelor,average,8,no,58.9
+S1538,21,male,4.3,3.2,2.8,no,83.3,4.3,poor,2,high school,poor,6,no,67.5
+S1539,18,male,3.8,4.1,1.6,no,100.0,7.2,good,4,unknown,good,6,yes,81.0
+S1540,23,female,4.0,3.0,3.0,no,83.2,7.7,good,3,bachelor,average,6,yes,74.7
+S1541,18,female,4.2,3.8,3.4,yes,84.8,5.4,good,2,high school,good,5,no,67.4
+S1542,19,male,4.5,4.9,0.8,no,80.2,6.2,good,1,bachelor,poor,8,no,72.2
+S1543,18,female,5.2,3.7,0.9,no,96.0,6.9,good,0,high school,poor,2,no,77.1
+S1544,17,female,4.1,2.8,1.6,no,100.0,7.3,poor,6,bachelor,average,7,no,87.9
+S1545,24,female,3.1,3.8,2.1,no,89.5,4.1,fair,5,master,average,4,yes,54.1
+S1546,21,male,4.5,2.7,1.2,yes,85.8,5.4,good,2,master,good,1,yes,62.9
+S1547,20,male,6.3,2.5,3.3,no,85.4,6.1,fair,6,high school,good,5,no,95.6
+S1548,18,female,3.3,2.1,2.3,no,61.2,7.3,poor,6,high school,poor,3,no,67.1
+S1549,23,male,2.0,4.4,1.8,no,92.5,9.5,good,4,bachelor,average,4,no,51.5
+S1550,17,female,5.2,1.5,0.2,yes,86.3,6.2,good,5,high school,average,7,no,97.9
+S1551,20,female,3.3,4.3,0.4,yes,89.3,4.8,poor,1,high school,average,5,no,67.0
+S1552,21,female,0.2,3.1,2.1,yes,77.9,7.0,good,5,master,good,4,yes,31.5
+S1553,20,female,4.8,0.8,0.0,no,81.2,8.1,good,5,high school,average,1,no,88.0
+S1554,17,other,2.7,2.9,2.9,no,80.9,6.6,fair,0,unknown,poor,6,no,53.4
+S1555,24,male,3.4,0.0,1.6,no,95.2,5.4,good,3,unknown,average,10,yes,83.4
+S1556,24,female,4.0,3.3,5.4,no,81.2,7.6,fair,6,bachelor,poor,6,no,79.0
+S1557,22,male,3.8,3.6,4.3,no,100.0,7.3,poor,1,bachelor,poor,7,yes,69.9
+S1558,24,male,4.6,1.8,1.6,no,89.3,5.3,fair,0,high school,average,1,yes,60.1
+S1559,22,female,2.8,2.6,1.7,no,72.2,7.0,fair,6,high school,good,4,no,70.3
+S1560,20,female,4.3,4.8,2.9,yes,83.7,7.7,fair,3,high school,good,9,no,79.8
+S1561,19,other,3.1,1.9,3.7,no,78.5,7.9,good,0,bachelor,good,10,yes,66.6
+S1562,23,female,4.6,1.2,0.0,no,63.1,6.4,good,3,unknown,average,6,no,91.7
+S1563,23,male,4.4,4.3,0.0,yes,100.0,6.1,fair,3,master,average,2,no,70.1
+S1564,20,male,2.1,4.9,1.1,no,92.0,8.0,good,3,high school,average,4,no,61.5
+S1565,18,female,5.1,2.5,2.4,no,90.3,5.0,poor,0,master,good,6,no,79.3
+S1566,18,male,2.7,3.7,2.3,no,86.7,7.0,poor,5,high school,good,4,yes,63.9
+S1567,24,male,4.7,4.1,3.0,no,71.2,4.9,good,3,bachelor,poor,10,yes,93.1
+S1568,23,male,4.1,1.6,0.5,no,80.2,7.8,poor,5,high school,poor,7,yes,89.8
+S1569,23,male,6.3,1.9,0.0,no,93.4,6.2,fair,6,unknown,good,3,yes,100.0
+S1570,22,male,3.2,4.0,2.7,no,74.5,8.0,good,6,master,good,6,yes,61.8
+S1571,19,male,3.0,4.5,0.9,no,59.7,7.1,fair,1,master,good,4,yes,51.5
+S1572,17,male,3.5,3.2,0.0,no,82.7,5.0,good,4,high school,good,3,no,60.4
+S1573,18,male,3.0,1.4,2.0,no,83.6,8.2,fair,5,bachelor,good,3,no,67.2
+S1574,23,other,4.7,4.9,2.7,no,86.4,8.4,poor,6,bachelor,average,2,no,89.6
+S1575,22,male,1.1,1.9,1.7,no,92.3,7.6,fair,4,master,good,3,yes,48.3
+S1576,21,male,1.9,2.1,1.3,no,91.4,5.6,fair,3,high school,good,10,no,61.7
+S1577,22,female,1.9,2.9,1.6,yes,87.6,6.1,fair,4,bachelor,good,1,yes,44.4
+S1578,18,male,4.9,4.4,1.4,yes,97.0,6.7,fair,4,high school,average,3,no,77.2
+S1579,18,female,6.1,3.5,0.3,yes,69.8,5.7,good,3,high school,average,9,yes,100.0
+S1580,22,female,3.3,3.0,1.0,no,90.0,8.5,good,5,master,average,4,no,73.0
+S1581,17,male,3.2,3.1,2.4,no,91.3,6.7,fair,3,high school,average,3,no,68.5
+S1582,20,male,3.6,2.6,2.2,no,72.6,3.3,fair,1,high school,good,8,no,61.0
+S1583,18,female,5.2,3.2,2.0,no,70.0,6.9,fair,2,bachelor,poor,1,yes,70.5
+S1584,22,female,2.1,0.0,0.7,no,77.5,6.1,good,0,bachelor,average,5,no,52.5
+S1585,23,male,3.9,2.1,1.6,no,78.4,6.4,good,3,high school,good,1,no,62.8
+S1586,22,female,5.0,2.8,0.0,yes,92.5,6.1,fair,3,high school,poor,7,yes,83.5
+S1587,19,male,4.3,1.1,2.0,no,78.9,7.5,good,4,master,average,5,no,71.4
+S1588,20,other,3.8,3.0,3.4,no,76.4,7.8,fair,1,high school,average,2,no,61.5
+S1589,21,male,5.0,2.3,0.2,no,78.9,6.8,poor,6,bachelor,good,1,no,75.4
+S1590,17,female,0.0,4.6,1.2,no,96.2,6.1,poor,6,bachelor,average,7,no,42.0
+S1591,24,female,4.5,4.4,2.2,no,85.1,6.5,fair,4,high school,good,1,no,64.0
+S1592,21,female,2.5,1.9,3.2,yes,83.2,6.5,fair,5,master,average,3,no,60.1
+S1593,20,female,0.8,2.3,1.3,yes,83.9,5.5,poor,3,bachelor,good,6,no,34.7
+S1594,20,male,4.3,2.4,1.0,yes,97.9,7.2,good,3,high school,average,6,no,88.0
+S1595,20,male,5.6,2.0,0.0,no,77.5,7.1,fair,4,bachelor,average,7,no,100.0
+S1596,21,male,3.3,2.7,1.9,no,98.2,8.3,fair,3,bachelor,poor,1,no,66.1
+S1597,23,male,4.9,1.6,4.0,no,87.1,8.0,fair,5,bachelor,poor,7,no,95.5
+S1598,20,female,5.9,1.1,2.1,yes,83.4,5.7,poor,2,master,average,2,yes,86.4
+S1599,22,male,5.5,3.2,1.8,no,100.0,7.5,fair,0,high school,poor,6,no,77.3
+S1600,21,male,6.0,3.3,2.2,no,74.4,5.4,fair,0,high school,average,8,yes,90.2
+S1601,24,other,4.6,1.5,1.8,no,81.5,7.3,fair,0,high school,good,5,yes,80.2
+S1602,20,female,3.6,3.6,0.9,no,72.7,5.9,poor,2,unknown,average,10,yes,72.9
+S1603,22,female,1.1,1.7,2.7,no,94.5,5.3,fair,3,unknown,average,3,no,35.8
+S1604,23,other,3.1,2.8,2.0,no,100.0,6.8,poor,4,master,good,8,yes,72.8
+S1605,19,male,2.2,3.5,1.8,no,100.0,3.3,good,6,bachelor,good,8,no,67.6
+S1606,23,male,6.8,2.5,0.7,no,97.2,4.4,good,1,bachelor,poor,4,no,93.1
+S1607,24,female,3.2,3.0,3.2,no,83.0,6.3,poor,3,bachelor,average,8,yes,57.5
+S1608,20,female,3.7,1.9,2.5,no,81.3,6.6,fair,2,bachelor,good,5,yes,61.1
+S1609,24,male,4.3,2.3,1.2,no,68.3,6.1,poor,5,high school,poor,5,no,77.4
+S1610,21,female,3.6,2.3,2.9,no,100.0,4.6,fair,2,master,good,3,no,69.6
+S1611,18,male,6.0,1.6,1.3,no,89.7,5.5,fair,6,high school,poor,7,no,100.0
+S1612,20,male,2.6,2.3,0.9,no,80.1,7.0,fair,0,master,good,9,no,69.3
+S1613,18,female,3.8,0.6,1.0,no,98.3,7.2,fair,3,bachelor,average,9,no,85.7
+S1614,22,female,2.4,1.9,0.0,no,75.3,6.5,good,6,high school,good,1,no,53.9
+S1615,19,female,1.5,2.2,2.3,no,89.1,7.9,fair,0,bachelor,average,1,no,43.7
+S1616,17,male,2.6,2.2,0.0,no,83.3,7.0,fair,1,bachelor,good,10,no,79.3
+S1617,24,female,3.4,2.2,0.4,no,91.4,5.6,fair,5,high school,poor,5,no,71.3
+S1618,23,male,2.9,2.4,0.0,no,84.4,6.2,good,0,bachelor,average,1,yes,61.4
+S1619,19,male,2.5,3.1,1.7,no,70.5,4.8,good,1,high school,good,4,no,45.1
+S1620,20,female,1.4,3.5,1.6,no,85.8,6.4,fair,2,unknown,average,1,no,39.8
+S1621,18,female,3.4,1.7,1.4,no,95.5,7.8,good,0,master,good,2,no,70.7
+S1622,23,female,1.2,1.1,0.7,no,84.7,7.3,fair,0,bachelor,average,2,yes,35.6
+S1623,18,female,4.6,1.2,0.5,no,92.8,8.2,good,4,master,good,4,no,93.0
+S1624,21,female,3.6,1.9,2.3,no,74.5,6.1,good,5,bachelor,average,8,yes,83.2
+S1625,18,female,1.3,2.1,1.2,no,84.7,8.1,poor,5,high school,good,2,yes,46.6
+S1626,21,male,3.0,1.6,2.1,no,78.8,6.3,good,6,bachelor,good,9,yes,70.8
+S1627,22,male,2.4,0.9,0.8,no,92.5,8.3,fair,2,bachelor,average,9,no,78.3
+S1628,23,male,4.0,2.0,2.0,no,85.3,6.5,fair,4,master,good,2,yes,70.7
+S1629,23,male,5.5,2.7,3.2,yes,91.9,7.3,fair,6,high school,good,1,no,82.6
+S1630,17,female,0.7,3.2,2.4,no,95.9,8.3,good,1,master,average,10,yes,50.3
+S1631,20,female,3.7,1.8,1.3,no,91.9,6.3,fair,6,master,good,10,no,80.9
+S1632,21,male,3.3,2.0,2.1,no,87.7,6.8,poor,1,bachelor,poor,9,yes,75.4
+S1633,17,male,4.5,1.4,1.5,no,75.0,8.0,good,2,master,good,2,yes,83.7
+S1634,18,female,3.8,2.5,1.8,no,85.0,6.3,poor,5,high school,average,8,no,76.8
+S1635,18,male,2.4,1.5,1.4,no,79.7,4.9,poor,1,master,poor,3,no,45.8
+S1636,17,female,3.0,3.2,1.6,no,81.6,9.1,fair,2,bachelor,average,1,yes,58.4
+S1637,23,female,2.3,0.4,2.0,no,81.3,5.9,fair,6,unknown,good,1,yes,70.3
+S1638,18,female,5.1,2.1,0.7,yes,75.2,6.7,fair,1,master,good,10,yes,99.4
+S1639,24,female,3.5,2.9,0.7,no,65.4,7.9,poor,3,high school,good,2,no,62.9
+S1640,22,female,6.4,2.7,0.3,yes,78.3,5.8,good,0,high school,average,7,no,98.0
+S1641,22,male,3.4,5.7,0.0,no,86.9,5.3,good,6,bachelor,poor,6,no,74.7
+S1642,24,female,2.4,2.9,0.5,no,71.5,6.8,fair,5,high school,good,2,yes,50.4
+S1643,17,female,1.2,1.3,2.0,no,85.2,4.3,fair,6,high school,good,4,no,49.4
+S1644,24,male,0.8,2.4,0.8,no,100.0,6.2,fair,3,bachelor,average,2,yes,35.3
+S1645,21,female,1.1,0.4,2.4,yes,95.2,6.8,good,2,unknown,average,1,yes,46.3
+S1646,21,female,3.9,2.4,1.8,no,100.0,6.2,poor,2,high school,average,3,no,68.4
+S1647,17,female,4.3,1.5,0.0,no,88.9,4.6,poor,6,unknown,average,4,no,84.2
+S1648,24,female,1.1,3.6,2.5,no,96.7,8.4,good,3,high school,good,10,yes,54.6
+S1649,21,female,4.8,1.8,2.7,no,77.8,6.6,fair,6,bachelor,average,5,no,88.0
+S1650,23,female,2.8,2.4,0.7,no,78.6,8.2,fair,0,bachelor,good,5,no,61.5
+S1651,24,female,3.7,1.7,2.3,yes,57.6,6.2,good,0,master,average,7,no,75.7
+S1652,23,female,5.9,4.6,0.9,no,96.9,5.4,good,4,bachelor,average,10,no,100.0
+S1653,21,female,4.8,2.1,1.9,no,100.0,6.8,fair,1,high school,good,8,no,82.6
+S1654,22,female,3.1,4.7,0.4,no,79.5,6.2,good,4,master,good,9,no,71.5
+S1655,21,female,2.2,3.5,0.0,no,82.5,5.1,poor,0,bachelor,average,7,no,57.6
+S1656,23,male,0.3,3.1,1.4,yes,77.5,8.3,good,3,bachelor,good,5,no,36.1
+S1657,19,female,2.4,2.9,1.7,no,88.8,5.8,fair,1,bachelor,average,9,yes,67.4
+S1658,20,female,3.2,3.0,1.4,yes,96.2,4.3,good,3,master,good,8,no,74.8
+S1659,18,male,2.0,0.2,0.5,no,67.6,8.1,good,4,bachelor,average,10,yes,73.6
+S1660,24,female,3.3,2.2,1.4,no,89.1,5.9,good,2,high school,good,9,yes,79.5
+S1661,19,male,3.6,3.5,2.1,no,82.2,5.8,good,3,bachelor,poor,10,no,62.5
+S1662,21,male,3.2,2.4,1.8,no,86.1,4.4,fair,4,unknown,average,8,yes,76.3
+S1663,22,female,2.5,0.8,2.0,no,89.6,8.6,fair,4,high school,good,6,no,75.6
+S1664,17,male,3.8,2.4,1.1,no,83.1,5.0,fair,4,high school,good,4,no,64.4
+S1665,21,female,4.2,4.5,3.1,no,84.0,6.6,good,2,high school,average,9,no,75.3
+S1666,22,female,1.9,4.0,0.5,yes,82.9,7.6,good,2,unknown,average,9,yes,50.4
+S1667,20,female,5.6,2.4,2.3,no,94.7,7.0,fair,6,high school,average,10,yes,100.0
+S1668,21,male,3.4,3.6,3.1,no,89.2,6.4,good,2,bachelor,good,10,no,76.4
+S1669,23,male,3.5,2.1,2.3,no,87.2,4.5,good,1,bachelor,good,9,no,69.9
+S1670,17,female,4.6,0.5,1.6,no,72.3,5.5,good,2,master,good,10,yes,88.9
+S1671,22,other,3.8,1.4,1.2,no,81.2,6.7,good,2,high school,average,3,yes,70.4
+S1672,22,female,4.9,4.4,2.9,no,94.0,5.6,fair,2,bachelor,good,3,no,69.4
+S1673,22,male,3.9,2.2,0.2,no,85.4,6.7,poor,3,master,average,6,yes,84.9
+S1674,20,female,2.6,2.2,0.7,no,91.6,7.3,poor,2,high school,poor,6,no,63.6
+S1675,21,female,4.0,2.1,1.4,no,100.0,7.7,fair,1,bachelor,good,6,no,82.2
+S1676,20,female,1.8,4.8,3.2,no,95.4,5.0,good,4,bachelor,good,5,no,37.4
+S1677,24,male,3.7,4.5,2.2,no,85.9,9.1,good,3,unknown,good,5,no,73.8
+S1678,18,female,3.5,5.2,0.7,yes,79.9,7.4,good,0,master,good,2,yes,53.4
+S1679,18,female,3.2,2.3,1.5,no,59.5,6.5,good,2,bachelor,good,7,no,64.2
+S1680,24,other,3.3,2.9,1.1,no,83.3,7.8,poor,6,unknown,good,4,no,70.4
+S1681,21,male,0.7,0.7,1.0,no,81.7,9.3,poor,6,unknown,average,3,no,51.5
+S1682,23,female,2.7,4.3,2.9,no,88.9,4.8,poor,4,unknown,average,8,no,53.4
+S1683,20,female,3.6,1.1,0.3,yes,83.5,6.2,fair,4,high school,good,4,no,77.2
+S1684,17,male,3.7,2.8,3.6,no,81.8,3.6,fair,3,bachelor,good,4,yes,59.8
+S1685,22,female,2.0,1.2,2.7,no,67.2,6.7,poor,6,bachelor,average,8,no,55.4
+S1686,22,female,5.4,1.8,3.0,yes,75.6,6.9,fair,0,high school,average,1,no,69.9
+S1687,21,male,2.2,1.5,1.3,yes,89.8,6.5,poor,5,master,average,9,no,71.6
+S1688,23,male,5.0,1.8,1.6,no,100.0,5.7,good,6,high school,poor,7,no,92.9
+S1689,18,female,4.1,1.9,0.2,no,84.0,4.0,fair,6,unknown,good,2,no,72.4
+S1690,18,male,2.5,1.8,1.2,yes,88.3,6.9,fair,1,high school,average,6,no,70.5
+S1691,22,female,6.2,3.5,2.3,no,94.5,8.2,fair,5,bachelor,good,8,no,100.0
+S1692,21,male,1.7,1.2,3.2,no,76.9,5.8,good,4,high school,average,5,yes,37.4
+S1693,20,female,4.9,2.8,0.6,no,88.7,7.0,fair,5,high school,average,6,no,88.7
+S1694,18,male,5.0,4.0,1.4,no,77.6,4.6,fair,6,high school,poor,10,no,88.6
+S1695,20,female,2.5,1.9,1.6,no,93.6,7.0,good,4,bachelor,good,8,no,68.5
+S1696,23,other,5.6,1.6,0.3,no,86.5,6.0,fair,5,master,good,6,no,100.0
+S1697,18,other,3.1,2.2,2.5,no,88.0,5.6,good,4,high school,good,9,no,66.9
+S1698,18,female,3.9,3.9,1.0,no,77.2,5.6,fair,4,high school,poor,9,no,71.5
+S1699,19,male,3.9,2.7,1.6,no,92.1,6.0,fair,3,bachelor,average,9,no,77.8
+S1700,18,female,3.3,1.9,1.3,no,100.0,7.0,poor,0,bachelor,poor,6,yes,67.7
+S1701,24,male,4.7,3.1,0.9,no,74.9,4.9,good,4,high school,average,9,yes,96.4
+S1702,17,male,4.7,1.2,1.8,no,81.6,6.0,fair,1,master,good,3,no,83.1
+S1703,24,male,0.9,3.3,1.6,yes,87.3,6.5,poor,6,bachelor,good,5,no,37.9
+S1704,21,female,5.5,3.0,1.4,no,92.9,5.2,fair,6,high school,good,2,yes,76.3
+S1705,21,female,1.0,2.1,1.0,no,79.4,8.7,fair,1,bachelor,average,8,yes,52.6
+S1706,20,female,5.0,1.5,2.2,no,56.7,5.5,poor,2,master,average,4,no,83.6
+S1707,24,male,5.2,1.4,3.6,no,98.6,5.7,good,4,bachelor,average,6,no,92.0
+S1708,24,male,1.9,3.1,2.0,no,92.6,5.3,good,4,unknown,poor,6,no,53.2
+S1709,24,other,2.9,4.0,2.9,no,67.6,8.7,poor,4,high school,good,5,yes,56.4
+S1710,23,male,1.8,1.7,0.3,no,78.9,7.2,fair,5,high school,good,1,no,58.1
+S1711,18,male,3.2,3.1,2.0,no,100.0,5.4,good,4,high school,average,7,no,70.9
+S1712,17,male,3.0,0.0,0.6,yes,99.5,7.8,fair,4,bachelor,average,10,no,98.7
+S1713,20,female,4.7,1.8,0.2,yes,94.4,6.7,fair,1,bachelor,good,8,no,83.3
+S1714,24,female,5.5,2.5,1.0,no,83.2,6.8,fair,0,bachelor,good,1,yes,80.6
+S1715,24,male,5.6,1.4,3.1,no,85.8,6.1,good,0,master,good,10,no,91.3
+S1716,19,male,2.7,1.4,2.8,no,83.7,5.6,good,2,high school,average,7,yes,63.5
+S1717,20,female,3.2,1.7,2.1,yes,96.3,6.9,good,1,master,average,4,yes,66.3
+S1718,24,female,1.0,2.9,0.1,no,76.2,5.8,poor,4,bachelor,good,6,no,49.9
+S1719,20,male,2.3,2.3,1.6,yes,76.9,8.7,fair,0,high school,good,9,no,68.9
+S1720,18,female,4.9,0.0,2.1,yes,95.1,5.0,good,3,bachelor,average,5,no,94.2
+S1721,19,male,5.9,0.0,2.0,yes,84.6,8.3,poor,3,high school,good,8,no,100.0
+S1722,20,male,1.6,1.8,0.0,no,98.8,6.4,good,3,bachelor,good,5,no,58.6
+S1723,17,female,2.6,3.0,0.8,no,78.3,6.9,good,4,bachelor,average,2,no,53.2
+S1724,17,male,3.5,0.0,1.7,no,84.5,7.5,poor,4,high school,average,4,yes,70.5
+S1725,21,female,3.9,1.9,2.4,no,75.8,5.7,good,2,bachelor,average,2,no,64.0
+S1726,19,male,2.3,1.9,0.0,yes,85.1,7.5,fair,6,bachelor,poor,7,yes,77.4
+S1727,19,male,4.1,4.2,1.6,no,70.2,3.3,good,2,high school,good,7,no,57.4
+S1728,21,other,2.8,2.0,2.0,no,80.1,5.6,fair,2,unknown,average,3,yes,59.9
+S1729,20,male,3.5,3.0,2.7,no,70.6,5.4,fair,5,high school,good,7,no,66.7
+S1730,19,female,4.3,2.7,2.6,yes,91.9,5.0,good,3,bachelor,good,1,no,58.4
+S1731,17,male,3.5,0.0,2.4,no,92.2,6.2,good,4,master,poor,1,no,63.6
+S1732,17,male,2.8,3.4,0.9,no,67.7,7.0,poor,3,master,average,9,no,62.6
+S1733,24,male,3.3,2.8,0.0,no,98.3,7.3,fair,2,bachelor,good,6,no,70.6
+S1734,18,female,3.4,3.1,1.4,no,100.0,6.8,poor,4,bachelor,good,5,no,75.2
+S1735,19,male,2.9,7.2,2.9,yes,85.5,5.7,fair,1,high school,good,6,no,50.1
+S1736,20,female,3.1,0.0,3.3,no,78.6,6.9,fair,0,bachelor,average,6,no,72.8
+S1737,21,male,5.9,4.6,2.6,yes,100.0,6.6,fair,0,high school,average,1,yes,72.7
+S1738,21,other,4.3,2.2,2.3,no,71.8,7.6,fair,2,high school,good,5,yes,76.0
+S1739,20,male,3.1,2.8,2.2,no,85.2,7.4,poor,6,bachelor,good,9,yes,74.1
+S1740,23,female,4.5,2.4,1.2,yes,86.8,6.5,poor,3,unknown,average,4,yes,79.0
+S1741,22,female,3.0,2.0,1.7,no,98.5,5.4,poor,1,bachelor,good,3,no,51.3
+S1742,18,female,5.3,1.8,3.6,no,88.6,5.7,fair,4,bachelor,average,1,yes,71.0
+S1743,21,female,4.1,2.9,0.8,yes,80.0,5.8,good,6,high school,good,2,yes,76.4
+S1744,19,female,3.3,0.7,3.6,no,75.5,6.1,poor,3,high school,good,3,yes,52.6
+S1745,18,female,4.2,3.4,1.4,no,81.6,6.8,good,2,master,average,4,no,74.0
+S1746,19,male,1.1,2.0,3.3,no,74.9,7.4,good,3,bachelor,good,7,no,42.6
+S1747,23,male,1.8,1.1,0.3,no,85.5,6.4,good,2,high school,average,6,no,49.8
+S1748,17,female,1.7,2.0,2.4,no,79.4,6.5,good,5,high school,average,8,no,45.7
+S1749,18,female,3.7,4.0,1.0,no,70.1,6.7,good,0,bachelor,poor,9,yes,77.2
+S1750,24,female,6.1,1.9,0.2,no,97.6,5.9,poor,6,bachelor,poor,6,no,98.5
+S1751,21,female,6.8,2.9,2.0,no,80.0,5.4,fair,0,high school,average,7,no,96.2
+S1752,18,male,4.5,1.6,2.9,yes,72.3,4.4,good,3,high school,good,4,yes,71.3
+S1753,18,male,4.3,3.4,0.9,no,83.3,5.7,fair,1,master,good,2,no,59.2
+S1754,18,female,0.8,3.3,0.2,no,85.7,7.1,good,4,bachelor,poor,9,no,51.8
+S1755,22,male,2.7,4.7,1.7,yes,67.5,5.7,poor,2,master,good,9,no,59.3
+S1756,18,male,2.3,2.3,1.7,no,88.3,6.2,good,4,bachelor,good,4,no,58.5
+S1757,19,female,2.6,3.3,2.4,no,74.5,7.1,fair,0,master,good,3,yes,44.5
+S1758,17,male,3.2,2.6,2.8,no,100.0,7.1,fair,1,high school,good,10,yes,75.4
+S1759,23,female,2.8,4.1,1.7,yes,90.2,5.2,fair,1,bachelor,average,6,yes,54.9
+S1760,20,male,0.5,1.6,3.8,yes,81.0,7.7,good,4,unknown,average,3,yes,30.2
+S1761,18,female,4.6,3.4,2.0,no,77.5,7.9,good,0,bachelor,good,1,yes,71.8
+S1762,21,male,1.9,2.3,1.4,no,84.0,5.1,fair,4,high school,poor,4,no,51.8
+S1763,18,male,3.9,2.4,0.0,yes,91.1,5.5,good,3,high school,poor,1,yes,59.5
+S1764,21,male,6.6,2.6,1.5,no,84.7,7.9,fair,1,master,poor,2,no,96.6
+S1765,19,male,2.1,2.8,1.4,yes,82.8,6.3,poor,1,master,average,3,no,44.1
+S1766,21,male,0.0,2.4,2.9,no,85.6,3.8,poor,3,unknown,average,8,no,30.5
+S1767,24,male,3.1,2.8,2.3,no,79.0,4.8,poor,0,bachelor,average,10,no,63.7
+S1768,20,female,5.2,4.4,0.5,no,81.6,6.2,fair,1,high school,poor,4,no,74.0
+S1769,17,male,6.4,3.7,2.0,no,64.1,5.1,fair,6,high school,good,4,no,98.8
+S1770,21,female,1.7,3.5,2.5,no,94.7,6.0,good,5,bachelor,good,10,no,53.0
+S1771,21,female,4.2,2.0,3.5,no,88.0,6.5,good,5,high school,average,9,no,84.6
+S1772,17,female,2.8,1.4,2.8,no,77.3,8.3,poor,5,master,poor,7,no,73.0
+S1773,20,male,3.3,3.6,2.6,no,100.0,6.2,fair,2,high school,poor,2,yes,57.1
+S1774,18,female,7.5,3.6,1.9,yes,85.9,7.8,fair,6,bachelor,average,3,no,100.0
+S1775,21,male,1.2,4.3,2.2,no,74.6,8.2,fair,2,bachelor,average,4,no,36.2
+S1776,17,male,3.9,1.8,3.2,no,93.6,8.2,poor,0,high school,average,4,no,65.6
+S1777,24,other,4.2,2.2,0.3,yes,89.0,6.8,poor,3,high school,good,10,yes,87.5
+S1778,24,male,5.1,0.5,1.4,no,88.9,4.1,good,4,bachelor,average,8,no,100.0
+S1779,19,female,3.6,2.0,1.0,yes,80.7,7.1,good,6,bachelor,average,10,no,85.6
+S1780,17,female,4.0,3.7,2.2,no,89.5,7.8,poor,0,high school,average,10,yes,89.4
+S1781,19,female,2.9,1.9,3.2,no,82.4,6.4,fair,4,bachelor,good,6,no,66.9
+S1782,24,female,3.9,3.3,1.1,yes,90.6,8.6,fair,0,unknown,good,3,no,56.0
+S1783,20,male,3.0,2.3,0.0,no,66.0,7.5,good,2,high school,good,9,no,77.9
+S1784,18,male,4.4,2.9,1.3,no,80.7,7.2,fair,5,high school,good,10,no,91.3
+S1785,17,female,2.9,1.1,2.8,no,100.0,7.8,poor,3,unknown,average,8,no,68.4
+S1786,23,male,4.1,2.6,2.4,no,77.3,6.9,good,2,bachelor,average,9,no,85.3
+S1787,24,male,3.5,0.0,2.3,no,79.0,3.5,fair,3,bachelor,good,5,yes,64.4
+S1788,24,male,5.2,2.3,1.5,no,80.5,5.9,fair,6,master,poor,3,no,82.8
+S1789,23,male,3.4,0.5,0.4,no,72.9,7.9,fair,4,bachelor,good,4,no,78.0
+S1790,22,male,0.8,3.9,2.4,no,62.9,5.5,fair,0,master,good,5,no,31.5
+S1791,24,male,5.4,3.4,0.9,no,82.7,6.2,fair,1,bachelor,good,9,no,92.3
+S1792,21,female,2.1,3.1,4.2,no,86.4,5.2,fair,1,bachelor,poor,9,yes,50.1
+S1793,20,female,2.5,4.3,2.4,no,84.5,8.6,fair,3,master,good,3,no,49.4
+S1794,17,female,2.6,1.4,1.2,no,83.6,8.5,poor,5,bachelor,average,7,no,80.3
+S1795,23,male,5.6,4.6,1.1,no,85.4,5.4,good,5,unknown,poor,6,yes,89.7
+S1796,21,male,0.3,3.6,1.7,no,95.2,6.7,poor,3,bachelor,average,4,yes,33.6
+S1797,23,male,8.2,2.2,1.5,no,83.1,5.7,poor,2,master,good,5,yes,100.0
+S1798,17,female,5.1,3.9,3.0,no,79.3,7.2,good,1,bachelor,average,10,no,90.6
+S1799,19,female,3.8,1.2,2.0,no,82.2,7.1,good,2,bachelor,average,2,yes,66.3
+S1800,17,male,3.4,1.5,1.0,no,90.8,7.5,good,4,bachelor,poor,7,yes,86.1
+S1801,22,female,3.9,1.8,3.9,no,99.1,6.9,fair,1,master,good,4,no,65.5
+S1802,17,male,4.3,1.9,1.9,no,78.7,10.0,fair,4,unknown,good,2,no,82.9
+S1803,17,female,4.5,1.2,2.6,no,86.0,5.3,good,0,bachelor,good,6,yes,76.3
+S1804,22,female,4.3,4.0,1.1,yes,88.4,4.4,good,2,high school,average,2,yes,59.0
+S1805,20,female,3.6,2.2,2.2,no,75.1,6.0,fair,3,bachelor,average,10,yes,76.1
+S1806,24,female,3.2,2.9,2.1,no,85.2,4.6,good,1,bachelor,good,2,yes,40.3
+S1807,17,female,3.3,1.8,0.0,no,70.3,4.7,poor,2,high school,average,7,yes,65.2
+S1808,22,male,3.2,0.3,4.0,yes,67.3,5.3,good,3,high school,good,1,no,43.9
+S1809,21,female,5.2,2.8,3.2,no,88.7,5.4,good,0,bachelor,good,7,yes,89.5
+S1810,19,male,4.4,0.2,1.4,no,81.2,5.4,good,1,high school,average,10,no,80.7
+S1811,19,female,0.0,2.4,0.6,yes,87.0,7.1,good,4,high school,average,5,no,53.0
+S1812,17,female,4.5,0.9,2.2,no,84.8,5.9,good,0,bachelor,good,1,no,70.6
+S1813,20,female,3.8,4.9,1.9,no,75.2,6.3,poor,5,high school,average,6,no,65.5
+S1814,20,male,3.5,3.6,2.2,no,84.5,7.6,fair,3,high school,average,7,no,75.1
+S1815,21,female,2.9,2.6,2.0,no,72.7,5.6,poor,1,master,good,1,no,43.5
+S1816,17,female,5.2,4.0,2.4,no,98.9,6.2,fair,1,high school,average,9,no,80.6
+S1817,19,female,4.9,1.5,3.4,no,71.4,6.9,good,6,high school,good,7,yes,88.2
+S1818,20,male,2.3,3.2,2.4,no,83.0,4.2,fair,6,bachelor,poor,1,yes,48.5
+S1819,17,male,4.1,2.7,0.6,no,74.6,3.6,fair,0,bachelor,good,3,no,67.3
+S1820,23,male,2.0,2.8,3.3,no,90.7,6.9,fair,1,master,poor,5,no,50.7
+S1821,20,male,1.4,4.0,3.6,no,81.7,7.1,good,3,master,poor,4,no,35.4
+S1822,22,female,2.6,3.4,5.3,no,79.8,9.0,poor,0,bachelor,good,2,no,49.1
+S1823,23,male,4.8,2.8,0.6,no,93.5,6.7,fair,4,high school,good,1,no,85.4
+S1824,24,other,4.9,0.5,2.1,no,85.3,7.5,poor,0,unknown,average,4,no,83.9
+S1825,20,male,4.3,1.3,0.0,yes,90.2,6.3,good,0,high school,average,7,no,90.4
+S1826,19,male,4.6,2.4,2.4,no,75.2,6.9,poor,4,high school,good,4,no,87.8
+S1827,18,female,4.3,2.6,1.2,no,71.0,8.5,good,5,bachelor,average,9,no,87.5
+S1828,23,female,2.5,1.1,3.9,no,86.1,4.0,fair,6,bachelor,good,8,no,58.2
+S1829,24,female,4.1,5.4,0.9,no,81.8,7.0,poor,3,unknown,good,8,yes,73.2
+S1830,21,female,4.7,4.3,0.0,no,91.3,9.1,good,5,bachelor,good,5,no,83.5
+S1831,21,female,4.6,3.2,1.3,no,84.2,6.8,poor,5,high school,average,1,yes,77.6
+S1832,19,male,5.3,2.6,0.0,yes,87.1,8.5,fair,5,high school,average,9,yes,98.4
+S1833,20,other,4.6,2.2,2.6,no,68.8,5.7,poor,6,bachelor,good,2,no,78.5
+S1834,17,other,4.0,1.4,0.0,yes,100.0,6.5,fair,2,high school,poor,6,yes,81.1
+S1835,20,female,5.1,2.6,1.8,no,83.4,6.5,fair,6,high school,average,10,no,100.0
+S1836,19,male,3.5,2.8,0.0,no,92.0,3.8,fair,5,unknown,poor,5,yes,58.7
+S1837,21,female,2.2,1.0,1.4,no,76.6,5.1,poor,2,high school,poor,10,no,62.6
+S1838,20,male,3.3,2.9,3.6,no,88.1,5.2,fair,4,bachelor,average,8,yes,60.3
+S1839,21,male,2.4,2.3,2.2,no,72.0,7.5,good,6,master,average,3,no,63.9
+S1840,23,male,2.5,0.2,0.9,yes,89.5,7.5,good,3,high school,good,6,yes,80.0
+S1841,24,male,3.3,1.5,1.8,yes,81.4,6.9,fair,5,high school,average,6,no,62.6
+S1842,17,female,2.3,2.0,1.8,no,85.3,7.5,fair,1,bachelor,average,10,no,71.4
+S1843,23,female,3.0,4.8,2.3,yes,92.0,6.3,fair,4,master,poor,3,no,60.6
+S1844,21,female,0.7,3.2,0.3,yes,72.7,7.9,fair,2,high school,good,7,yes,47.2
+S1845,21,male,3.8,0.9,2.5,no,78.2,6.5,poor,6,high school,average,4,yes,78.1
+S1846,18,male,3.5,3.1,0.0,no,89.6,6.6,fair,3,bachelor,good,5,yes,75.5
+S1847,18,male,2.3,0.6,1.1,no,100.0,6.2,fair,0,bachelor,good,9,no,73.5
+S1848,23,other,4.5,3.8,1.3,no,83.6,7.3,fair,3,high school,poor,6,no,74.6
+S1849,22,male,4.9,1.9,2.5,no,90.9,6.0,fair,3,bachelor,average,10,no,98.7
+S1850,23,female,1.1,2.4,1.8,no,83.9,7.7,good,5,high school,average,4,yes,49.2
+S1851,18,female,2.4,4.1,0.3,no,100.0,5.1,poor,5,bachelor,good,8,no,67.4
+S1852,21,male,2.3,1.0,0.7,no,67.5,5.2,good,6,bachelor,good,9,no,72.5
+S1853,19,female,2.1,0.8,2.0,no,85.9,7.3,good,6,master,good,10,yes,68.4
+S1854,23,female,4.7,1.8,1.7,no,68.7,6.4,fair,2,high school,average,5,no,70.0
+S1855,21,female,3.2,3.7,1.2,no,59.9,6.0,fair,6,high school,good,2,no,56.1
+S1856,19,female,3.1,0.7,1.3,yes,88.0,7.6,fair,2,high school,poor,6,yes,81.5
+S1857,19,male,0.5,0.0,2.6,yes,86.4,5.8,poor,5,master,poor,8,yes,45.0
+S1858,18,male,4.5,2.0,1.2,yes,82.2,6.3,fair,5,high school,good,5,yes,84.4
+S1859,23,female,1.6,3.2,1.7,no,83.9,8.2,good,1,high school,good,1,no,36.8
+S1860,20,female,3.6,3.9,4.2,no,100.0,8.3,poor,1,high school,poor,8,yes,65.6
+S1861,17,male,3.9,1.9,0.2,no,82.4,8.4,fair,4,bachelor,poor,9,yes,93.5
+S1862,18,female,5.5,2.0,0.0,no,90.1,6.2,good,5,high school,poor,1,no,93.7
+S1863,18,female,1.5,3.9,2.7,no,78.5,8.0,good,0,high school,poor,8,yes,42.3
+S1864,20,female,0.0,0.3,1.1,yes,88.0,5.4,fair,1,high school,average,10,yes,53.3
+S1865,17,male,3.8,2.0,1.4,no,82.6,5.4,good,2,master,good,2,no,65.9
+S1866,21,female,6.2,2.7,0.9,no,80.9,3.7,fair,3,bachelor,good,4,yes,87.9
+S1867,22,female,5.4,3.0,1.5,no,100.0,8.5,poor,6,bachelor,good,2,no,94.5
+S1868,23,male,3.8,1.9,3.6,no,96.8,5.5,fair,6,master,good,2,no,77.8
+S1869,22,male,2.8,2.5,2.7,yes,86.4,6.3,fair,4,master,average,10,no,74.6
+S1870,21,other,4.7,0.0,2.7,yes,62.0,5.4,good,1,high school,good,3,no,67.5
+S1871,24,male,2.0,1.7,0.2,yes,81.4,7.3,poor,3,master,good,8,yes,66.5
+S1872,18,female,4.2,3.0,0.5,no,100.0,6.0,fair,3,unknown,average,4,no,78.4
+S1873,17,female,4.3,1.3,0.0,no,82.7,4.9,fair,1,high school,good,7,no,84.9
+S1874,18,male,5.1,2.6,0.9,no,96.0,7.0,fair,0,master,average,10,no,96.6
+S1875,19,female,7.6,3.0,2.9,no,99.4,4.8,poor,0,high school,good,3,no,100.0
+S1876,18,male,4.1,2.1,2.4,no,87.2,5.5,fair,4,high school,good,10,no,83.1
+S1877,18,female,2.7,2.7,1.6,no,76.6,4.0,good,0,high school,average,3,no,36.9
+S1878,21,male,3.5,1.3,1.8,yes,60.6,4.8,fair,4,bachelor,good,2,no,60.0
+S1879,21,female,0.8,2.3,1.0,no,91.8,6.7,fair,2,high school,poor,6,no,44.3
+S1880,21,male,2.5,3.2,2.0,no,76.9,4.1,fair,1,bachelor,good,6,no,41.6
+S1881,22,male,2.9,2.7,2.6,yes,86.8,4.7,fair,3,master,average,1,no,45.5
+S1882,19,other,2.7,1.8,0.0,no,72.5,6.5,fair,4,bachelor,poor,7,no,68.2
+S1883,24,male,3.7,2.8,2.1,no,82.3,5.8,good,6,high school,average,4,no,75.5
+S1884,24,female,2.3,3.4,2.8,no,85.3,8.9,good,0,master,good,3,no,40.9
+S1885,21,male,5.2,0.0,1.3,no,87.7,8.7,fair,6,high school,poor,8,no,100.0
+S1886,17,female,3.5,3.9,2.6,no,73.9,5.5,fair,4,high school,good,2,yes,65.6
+S1887,22,male,3.5,2.1,4.9,no,97.0,7.2,good,5,unknown,poor,9,no,75.9
+S1888,20,other,3.0,3.0,1.7,yes,79.0,7.4,fair,4,bachelor,good,8,yes,69.8
+S1889,17,male,3.7,3.9,2.2,yes,68.3,5.8,fair,0,high school,good,8,no,66.6
+S1890,23,male,4.7,0.9,1.0,yes,83.9,4.7,fair,5,high school,average,3,no,84.5
+S1891,23,male,2.2,1.6,2.0,yes,85.3,6.5,good,5,high school,average,4,yes,65.6
+S1892,17,male,2.5,2.2,2.3,no,86.6,6.3,fair,0,high school,good,2,no,46.8
+S1893,21,female,3.0,1.6,2.0,no,98.6,6.0,good,5,bachelor,good,2,no,67.7
+S1894,20,male,1.5,4.6,0.7,yes,82.6,7.0,good,1,bachelor,good,4,yes,45.4
+S1895,20,female,2.3,1.5,2.0,no,83.8,5.6,fair,3,bachelor,average,6,no,57.0
+S1896,22,male,2.8,1.8,3.4,yes,74.0,5.1,good,6,high school,average,5,no,58.4
+S1897,20,male,4.8,2.7,2.3,no,93.2,6.6,good,1,high school,good,1,yes,70.8
+S1898,23,female,3.9,1.1,2.9,no,86.8,7.0,fair,1,master,average,10,no,75.7
+S1899,19,female,3.8,2.0,1.5,no,80.8,5.1,poor,0,unknown,average,1,no,55.7
+S1900,21,male,4.8,2.9,2.6,no,66.0,7.6,poor,0,master,average,6,yes,82.1
+S1901,20,male,3.3,2.1,2.1,no,99.4,4.4,fair,6,high school,good,3,yes,71.4
+S1902,22,male,4.1,2.4,0.8,no,72.7,5.8,fair,3,master,good,3,no,66.7
+S1903,23,female,3.3,1.9,2.2,no,79.1,6.2,fair,4,high school,average,7,no,70.9
+S1904,19,female,3.9,0.7,0.7,yes,88.6,5.7,poor,1,high school,poor,1,yes,73.0
+S1905,18,male,2.6,2.9,1.1,yes,73.0,5.8,good,5,bachelor,poor,1,yes,53.9
+S1906,18,female,0.0,4.6,2.0,yes,70.1,8.7,fair,3,bachelor,average,10,no,43.4
+S1907,19,female,3.3,2.5,2.1,no,63.8,5.5,fair,1,high school,average,3,no,55.4
+S1908,23,female,5.6,2.8,0.5,yes,92.2,9.4,fair,4,bachelor,good,8,no,100.0
+S1909,22,female,4.9,3.3,3.0,no,79.5,7.0,fair,5,bachelor,average,1,no,71.8
+S1910,19,male,4.9,1.0,2.4,no,100.0,6.6,fair,1,unknown,average,10,no,89.2
+S1911,21,male,5.4,4.5,1.0,no,75.1,7.1,fair,2,unknown,good,4,no,83.9
+S1912,21,male,3.6,2.7,0.1,no,75.8,9.5,poor,6,high school,average,9,no,89.1
+S1913,18,male,3.8,4.5,1.6,yes,79.3,5.3,good,3,high school,good,4,no,53.5
+S1914,20,female,2.6,1.6,1.3,yes,87.4,5.2,good,6,bachelor,poor,10,no,72.9
+S1915,22,female,3.0,4.7,1.9,no,80.3,5.6,fair,0,high school,average,8,no,61.0
+S1916,18,male,4.4,3.4,1.4,no,91.1,6.5,good,1,high school,good,7,no,69.1
+S1917,20,male,5.3,3.2,0.0,no,75.2,4.4,good,5,high school,good,3,no,77.2
+S1918,20,male,3.3,2.8,1.4,yes,71.2,6.5,poor,5,bachelor,average,7,no,71.9
+S1919,24,female,2.8,2.2,1.5,no,67.0,8.5,good,3,high school,good,7,yes,74.7
+S1920,21,male,3.5,3.9,2.5,yes,62.8,6.7,good,3,unknown,good,10,no,74.5
+S1921,23,female,4.4,2.7,1.0,no,79.8,6.1,fair,6,unknown,average,3,no,85.4
+S1922,17,male,1.3,0.1,3.6,no,82.0,5.8,poor,5,master,average,2,yes,44.3
+S1923,23,male,0.1,1.2,0.0,no,78.7,7.6,poor,5,high school,good,9,no,53.4
+S1924,17,other,2.7,2.3,3.2,yes,97.4,5.5,poor,5,bachelor,average,1,yes,57.4
+S1925,19,other,1.7,2.9,1.6,yes,97.3,8.7,good,1,unknown,good,7,no,53.6
+S1926,21,male,2.7,2.4,2.7,no,81.7,8.8,fair,5,high school,good,4,yes,58.8
+S1927,20,female,3.3,4.0,1.9,no,67.1,6.8,good,0,bachelor,good,2,no,43.5
+S1928,22,female,2.8,0.2,3.1,no,79.3,6.5,good,5,high school,average,2,no,65.6
+S1929,17,female,5.7,2.7,1.4,no,79.0,7.7,good,0,master,average,8,yes,89.8
+S1930,23,male,4.0,0.3,0.6,no,78.4,7.8,good,1,master,good,7,no,89.5
+S1931,20,female,4.0,3.4,3.4,yes,78.0,5.5,poor,3,bachelor,average,7,yes,68.8
+S1932,17,female,4.4,2.4,1.7,no,78.5,5.9,fair,0,bachelor,average,5,no,76.8
+S1933,17,female,1.8,3.0,2.0,no,81.1,4.9,good,1,high school,average,10,no,47.5
+S1934,24,male,5.1,1.5,3.2,no,78.6,7.0,poor,5,high school,poor,8,yes,89.3
+S1935,17,male,3.4,4.0,0.7,yes,87.1,7.3,poor,1,master,good,2,no,62.0
+S1936,22,male,4.5,3.8,2.5,no,88.6,4.9,good,5,bachelor,average,2,yes,66.1
+S1937,21,female,1.9,3.2,1.2,no,75.9,6.0,good,6,bachelor,good,5,no,41.7
+S1938,22,male,1.2,2.3,1.7,no,97.7,4.9,fair,1,high school,poor,1,no,28.0
+S1939,18,female,4.7,3.2,1.9,no,75.2,5.4,good,3,unknown,good,6,no,71.0
+S1940,20,other,4.1,1.7,0.1,yes,68.8,7.2,good,0,master,average,4,no,67.5
+S1941,21,male,2.1,3.5,0.9,no,88.8,5.6,fair,6,high school,good,6,no,63.4
+S1942,24,female,2.2,4.5,3.3,no,76.8,6.1,poor,3,high school,good,7,no,50.2
+S1943,21,male,5.2,3.8,2.8,no,88.2,4.5,good,2,high school,poor,3,no,72.0
+S1944,21,female,1.7,1.6,1.7,no,61.0,6.7,fair,5,bachelor,good,8,yes,67.9
+S1945,23,male,6.0,2.9,2.1,yes,98.9,6.4,poor,0,unknown,average,7,no,100.0
+S1946,21,female,2.1,0.9,1.5,no,91.7,5.6,fair,3,bachelor,good,1,yes,55.0
+S1947,24,female,4.5,3.2,3.3,yes,70.0,6.3,good,0,high school,good,6,yes,59.9
+S1948,22,female,3.0,3.0,1.6,no,70.2,6.7,fair,2,master,good,7,no,63.2
+S1949,21,female,4.4,0.3,2.1,no,100.0,5.5,fair,4,bachelor,good,4,no,84.5
+S1950,19,female,2.7,1.1,3.1,no,77.6,4.7,fair,5,high school,average,2,no,50.8
+S1951,20,female,3.3,2.2,0.9,no,76.7,8.7,good,5,bachelor,poor,10,no,94.0
+S1952,21,female,3.6,2.1,3.5,yes,62.3,5.7,poor,1,high school,average,9,no,65.6
+S1953,20,female,2.0,1.0,0.1,no,81.5,6.4,fair,5,high school,average,7,no,61.7
+S1954,19,male,4.6,3.0,3.6,no,82.7,7.7,good,5,master,good,1,yes,66.0
+S1955,19,female,2.7,2.8,1.4,yes,92.2,10.0,poor,3,high school,average,8,no,86.9
+S1956,20,female,3.2,2.3,1.5,no,71.0,5.0,good,6,high school,good,3,no,59.6
+S1957,17,female,2.0,1.6,0.0,no,69.8,7.0,good,5,high school,average,4,no,49.1
+S1958,18,male,0.0,3.8,1.3,yes,89.5,5.7,good,5,high school,average,5,no,31.1
+S1959,23,female,3.2,4.5,0.7,no,95.1,5.9,fair,2,master,good,1,no,45.7
+S1960,17,male,7.1,1.9,1.1,yes,69.3,5.6,good,6,high school,average,6,no,100.0
+S1961,17,female,4.7,1.8,1.6,no,95.8,5.1,good,2,master,good,10,no,81.1
+S1962,22,male,3.5,3.1,2.9,yes,85.4,6.5,good,0,master,average,6,no,55.1
+S1963,23,female,3.1,2.1,2.0,no,95.9,4.7,poor,0,high school,good,2,no,53.3
+S1964,23,other,3.5,2.3,2.1,no,84.3,7.6,good,5,high school,poor,10,yes,89.1
+S1965,17,male,4.3,3.4,0.6,no,59.8,6.6,fair,5,master,average,6,yes,77.3
+S1966,21,other,1.7,0.2,0.8,no,83.5,7.0,poor,1,high school,good,8,yes,56.4
+S1967,22,male,5.2,4.1,3.8,no,95.6,5.9,fair,0,unknown,good,6,no,76.1
+S1968,22,female,4.6,2.6,1.0,no,76.1,6.1,good,3,high school,average,4,no,74.6
+S1969,19,female,4.6,2.0,3.6,yes,81.1,6.8,fair,5,bachelor,average,4,no,83.0
+S1970,24,female,4.2,2.4,1.5,no,83.2,5.1,fair,3,bachelor,average,9,yes,85.9
+S1971,23,female,3.5,2.5,1.8,no,56.0,6.1,good,5,high school,average,6,no,64.5
+S1972,17,female,4.5,0.4,3.0,no,100.0,5.5,fair,3,high school,good,8,no,91.9
+S1973,19,male,4.4,4.3,3.2,no,76.0,5.4,good,4,master,good,8,no,74.6
+S1974,20,male,3.0,2.5,1.7,no,90.1,4.0,fair,3,bachelor,poor,7,no,70.9
+S1975,18,female,2.6,3.0,1.4,no,84.1,8.1,fair,6,bachelor,average,3,no,66.7
+S1976,24,female,3.7,3.6,1.7,no,97.6,5.7,good,0,bachelor,good,10,yes,77.4
+S1977,24,female,5.8,1.3,2.2,yes,89.1,7.9,good,5,high school,average,1,yes,99.0
+S1978,24,female,1.6,3.1,2.8,no,82.7,7.8,fair,0,bachelor,good,5,yes,43.5
+S1979,22,male,1.3,2.2,1.8,no,76.1,5.0,good,6,high school,poor,10,no,53.4
+S1980,20,female,3.7,3.5,2.5,no,93.0,5.2,poor,6,high school,good,10,yes,81.0
+S1981,24,male,3.6,0.0,3.6,no,66.3,9.6,fair,3,bachelor,average,2,no,66.2
+S1982,20,female,3.8,2.4,2.2,yes,91.5,8.6,fair,2,high school,good,10,no,88.0
+S1983,21,male,3.9,1.8,2.1,no,74.0,6.5,poor,2,master,average,2,no,64.4
+S1984,24,male,3.2,3.0,0.1,no,97.5,6.8,fair,6,high school,average,7,no,82.4
+S1985,18,male,5.7,3.1,0.0,yes,86.6,5.7,fair,2,master,good,3,yes,80.9
+S1986,20,male,1.1,1.7,2.2,no,91.4,7.0,poor,5,master,poor,8,no,59.6
+S1987,20,female,2.3,1.6,1.7,yes,85.8,5.6,fair,1,high school,average,9,no,56.2
+S1988,18,male,3.3,2.4,1.2,no,67.5,4.1,fair,4,bachelor,average,8,yes,72.5
+S1989,24,male,1.0,1.4,2.1,yes,76.4,4.9,fair,3,high school,average,6,no,47.6
+S1990,18,male,3.2,3.5,1.7,no,91.7,6.5,good,1,master,good,5,no,63.6
+S1991,20,male,6.0,2.1,3.0,no,86.7,5.1,good,2,high school,good,3,no,85.3
+S1992,18,male,3.5,0.0,1.9,no,96.8,6.4,fair,3,bachelor,poor,3,no,71.8
+S1993,20,male,3.8,2.1,1.0,no,89.0,5.2,good,1,high school,good,7,no,70.9
+S1994,20,female,1.6,1.3,2.9,no,75.3,5.6,good,0,high school,average,5,no,41.7
+S1995,21,female,2.6,0.5,1.6,no,77.0,7.5,fair,2,high school,good,6,yes,76.1
+S1996,17,female,2.9,1.0,2.4,yes,86.0,6.8,poor,1,high school,average,6,yes,65.9
+S1997,20,male,3.0,2.6,1.3,no,61.9,6.5,good,5,bachelor,good,9,yes,64.4
+S1998,24,male,5.4,4.1,1.1,yes,100.0,7.6,fair,0,bachelor,average,1,no,69.7
+S1999,19,female,4.3,2.9,1.9,no,89.4,7.1,good,2,bachelor,average,8,no,74.9
